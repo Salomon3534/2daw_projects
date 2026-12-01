@@ -1,6 +1,6 @@
 import csv
 
-with open("estudiantes.csv", newline="", encoding="utf-8") as archivo:
+with open("csv/files/estudiantes.csv", newline="", encoding="utf-8") as archivo:
     lector = csv.DictReader(archivo)
     for estudiante in lector:
         nota = float(estudiante["nota"])

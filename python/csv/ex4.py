@@ -1,6 +1,6 @@
 import csv
 
-with open("clientes.csv", newline="", encoding="utf-8") as archivo:
+with open("csv/files/clientes.csv", newline="", encoding="utf-8") as archivo:
     lector = csv.DictReader(archivo)
     clientes_limpios = []
 

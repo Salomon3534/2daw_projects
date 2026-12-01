@@ -1,8 +1,9 @@
 import csv
 
 
-with open("./csv_files/productos2.csv", newline="", encoding="utf-8") as productos_archivo, \
-     open("./csv_files/productos.csv", newline="", encoding="utf-8") as precios_archivo:
+with(open("csv/files/productos2.csv", newline="", encoding="utf-8") as productos_archivo,
+     open("csv/files/productos.csv", newline="", encoding="utf-8") as precios_archivo):
+    
     productos = csv.DictReader(productos_archivo)
     precios = csv.DictReader(precios_archivo)
 

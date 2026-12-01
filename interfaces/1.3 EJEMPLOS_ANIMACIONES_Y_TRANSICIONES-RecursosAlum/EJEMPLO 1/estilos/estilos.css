@@ -1,0 +1,253 @@
+body {
+  background:white;
+  margin:50px;
+}
+
+/* EJEMPLO 1*/
+#recuadro1{
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+}
+
+#recuadro1:hover{
+  width:300px;
+}
+
+#recuadro2{
+  border-radius: 20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro2:hover{
+  width:300px;
+}
+
+/* EJEMPLO 2*/
+#recuadro3{
+  border-radius: 20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:width ,
+             background-color ;
+  -moz-transition:width ,
+                 background-color ;
+  -ms-transition:width ,
+                 background-color ;
+  -webkit-transition:width ,
+                     background-color ;
+  -o-transition:width ,
+                background-color ;
+}
+
+#recuadro3:hover{
+  width:300px;
+  background-color: #f00;
+}
+
+/*EJEMPLO 3*/
+/*Cambiar valores, tiempos, ver como le afecta a la transicion */
+.box-demo-transitions{
+    position:relative;
+    height:340px;
+    padding:20px;
+    margin-bottom:20px;
+    border: 1px solid #D8D8D8;
+    background: #EFEFEF;
+}
+.box-effect{
+    position:relative;
+    height:40px;
+    width:80px;
+    margin-bottom:10px;
+    line-height: 40px;
+    text-align:center;
+    font-size:12px;
+    color:#fff;
+    background: #2A2925;
+}
+
+.box-effect.ease {
+    -webkit-transition:;
+    -moz-transition:;
+    -o-transition:;
+    transition:;
+}
+.box-effect.ease-in {
+    -webkit-transition: ;
+    -moz-transition: ;
+    -o-transition: ;
+    transition: ;
+}
+.box-effect.ease-out {
+    -webkit-transition: ;
+    -moz-transition: ;
+    -o-transition: ;
+    transition: ;
+}
+.box-effect.ease-in-out {
+    -webkit-transition: ;
+    -moz-transition: ;
+    -o-transition: ;
+    transition: ;
+}
+.box-effect.linear {
+    -webkit-transition: ;
+    -moz-transition: ;
+    -o-transition: ;
+    transition: ;
+}
+.box-effect.cubic-bezier {
+    -webkit-transition: ;
+    -moz-transition: ;
+    -o-transition: ;
+    transition: ;
+}
+
+.box-demo-transitions:hover .box-effect {
+    margin-left: 455px;
+    background-color: #6BAB96;
+	}
+
+
+/* EJEMPLO 4*/
+
+
+#recuadro41{
+  margin: 5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition: ;
+  -webkit-transition:;
+  -o-transition:
+}
+
+#recuadro41:hover{
+  width:300px;
+}
+
+
+#recuadro42{
+  margin: 5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro42:hover{
+  width:300px;
+}
+
+#recuadro43{
+  margin: 5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro43:hover{
+  width:300px;
+}
+
+#recuadro44{
+  margin: 5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro44:hover{
+  width:300px;
+}
+
+#recuadro45{
+  margin: 5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro45:hover{
+  width:300px;
+}
+
+/*EJEMPLO 5*/
+
+#recuadro51{
+  margin:5px;
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:;
+  -moz-transition:;
+  -ms-transition:;
+  -webkit-transition:;
+  -o-transition:;
+}
+
+#recuadro51:hover{
+  width:300px;
+}
+
+#recuadro52{
+  margin:5px;
+  border-radius: 20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:width ,
+             background-color ;
+  -moz-transition:width ,
+                  background-color ;
+  -ms-transition:width ,
+                 background-color ;
+  -webkit-transition:width 1s ease,
+                     background-color ;
+  -o-transition:width ,
+                background-color ;
+}
+
+#recuadro52:hover{
+  width:300px;
+  background-color:#ff8000;
+}
+
+ 

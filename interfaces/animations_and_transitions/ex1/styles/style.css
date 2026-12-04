@@ -1,0 +1,244 @@
+
+body {
+  background:white;
+  margin:50px;
+}
+
+/* EJEMPLO 1*/
+#recuadro1{
+  border-radius: 20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+}
+
+#recuadro1:hover{
+  width:300px;
+}
+
+#recuadro2{
+  border-radius: 20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:width 1s;
+  -moz-transition:width 1s;
+  -ms-transition:width 1s;
+  -webkit-transition:width 1s;
+  -o-transition:width 1s;
+}
+
+#recuadro2:hover{
+  width:300px;
+}
+
+/* EJEMPLO 2*/
+#recuadro3{
+  border-radius: 20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:width 1s, background-color 1s;
+  -moz-transition:width 1s, background-color 1s;
+  -ms-transition:width 1s, background-color 1s;
+  -webkit-transition:width 1s, background-color 1s;
+  -o-transition:width 1s, background-color 1s;
+}
+
+#recuadro3:hover{
+  width:300px;
+  background-color:#f00;
+}
+
+/* EJEMPLO 3*/
+.box-demo-transitions{
+    position:relative;
+    height:340px;
+    padding:20px;
+    margin-bottom:20px;
+    border: 1px solid #D8D8D8;
+    background: #EFEFEF;
+}
+
+.box-effect{
+    position:relative;
+    height:40px;
+    width:80px;
+    margin-bottom:10px;
+    line-height:40px;
+    text-align:center;
+    font-size:12px;
+    color:#fff;
+    background:#2A2925;
+}
+
+.box-effect.ease {
+    -webkit-transition:margin-left 2s ease, background-color 2s ease;
+    -moz-transition:margin-left 2s ease, background-color 2s ease;
+    -o-transition:margin-left 2s ease, background-color 2s ease;
+    transition:margin-left 2s ease, background-color 2s ease;
+}
+
+.box-effect.ease-in {
+    -webkit-transition:margin-left 2s ease-in, background-color 2s ease-in;
+    -moz-transition:margin-left 2s ease-in, background-color 2s ease-in;
+    -o-transition:margin-left 2s ease-in, background-color 2s ease-in;
+    transition:margin-left 2s ease-in, background-color 2s ease-in;
+}
+
+.box-effect.ease-out {
+    -webkit-transition:margin-left 2s ease-out, background-color 2s ease-out;
+    -moz-transition:margin-left 2s ease-out, background-color 2s ease-out;
+    -o-transition:margin-left 2s ease-out, background-color 2s ease-out;
+    transition:margin-left 2s ease-out, background-color 2s ease-out;
+}
+
+.box-effect.ease-in-out {
+    -webkit-transition:margin-left 2s ease-in-out, background-color 2s ease-in-out;
+    -moz-transition:margin-left 2s ease-in-out, background-color 2s ease-in-out;
+    -o-transition:margin-left 2s ease-in-out, background-color 2s ease-in-out;
+    transition:margin-left 2s ease-in-out, background-color 2s ease-in-out;
+}
+
+.box-effect.linear {
+    -webkit-transition:margin-left 2s linear, background-color 2s linear;
+    -moz-transition:margin-left 2s linear, background-color 2s linear;
+    -o-transition:margin-left 2s linear, background-color 2s linear;
+    transition:margin-left 2s linear, background-color 2s linear;
+}
+
+.box-effect.cubic-bezier {
+    -webkit-transition:margin-left 2s cubic-bezier(0.68, -0.55, 0.27, 1.55), background-color 2s;
+    -moz-transition:margin-left 2s cubic-bezier(0.68, -0.55, 0.27, 1.55), background-color 2s;
+    -o-transition:margin-left 2s cubic-bezier(0.68, -0.55, 0.27, 1.55), background-color 2s;
+    transition:margin-left 2s cubic-bezier(0.68, -0.55, 0.27, 1.55), background-color 2s;
+}
+
+.box-demo-transitions:hover .box-effect {
+    margin-left:455px;
+    background-color:#6BAB96;
+}
+
+/* EJEMPLO 4*/
+
+#recuadro41{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 2s ease;
+  -moz-transition:width 2s ease;
+  -ms-transition:width 2s ease;
+  -webkit-transition:width 2s ease;
+  -o-transition:width 2s ease;
+}
+
+#recuadro41:hover{
+  width:300px;
+}
+
+#recuadro42{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 2s linear;
+  -moz-transition:width 2s linear;
+  -ms-transition:width 2s linear;
+  -webkit-transition:width 2s linear;
+  -o-transition:width 2s linear;
+}
+
+#recuadro42:hover{
+  width:300px;
+}
+
+#recuadro43{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 2s ease-in;
+  -moz-transition:width 2s ease-in;
+  -ms-transition:width 2s ease-in;
+  -webkit-transition:width 2s ease-in;
+  -o-transition:width 2s ease-in;
+}
+
+#recuadro43:hover{
+  width:300px;
+}
+
+#recuadro44{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 2s ease-out;
+  -moz-transition:width 2s ease-out;
+  -ms-transition:width 2s ease-out;
+  -webkit-transition:width 2s ease-out;
+  -o-transition:width 2s ease-out;
+}
+
+#recuadro44:hover{
+  width:300px;
+}
+
+#recuadro45{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 2s ease-in-out;
+  -moz-transition:width 2s ease-in-out;
+  -ms-transition:width 2s ease-in-out;
+  -webkit-transition:width 2s ease-in-out;
+  -o-transition:width 2s ease-in-out;
+}
+
+#recuadro45:hover{
+  width:300px;
+}
+
+/* EJEMPLO 5*/
+
+#recuadro51{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ddd;
+  width:200px;
+  padding:10px;
+  transition:width 1s ease 1s;
+  -moz-transition:width 1s ease 1s;
+  -ms-transition:width 1s ease 1s;
+  -webkit-transition:width 1s ease 1s;
+  -o-transition:width 1s ease 1s;
+}
+
+#recuadro51:hover{
+  width:300px;
+}
+
+#recuadro52{
+  margin:5px;
+  border-radius:20px;  
+  background-color:#ff0;
+  width:200px;
+  padding:10px;
+  transition:width 1s ease, background-color 1s ease 1s;
+  -moz-transition:width 1s ease, background-color 1s ease 1s;
+  -ms-transition:width 1s ease, background-color 1s ease 1s;
+  -webkit-transition:width 1s ease, background-color 1s ease 1s;
+  -o-transition:width 1s ease, background-color 1s ease 1s;
+}
+
+#recuadro52:hover{
+  width:300px;
+  background-color:#ff8000;
+}

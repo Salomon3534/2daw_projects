@@ -1,0 +1,204 @@
+
+/* EJEMPLO 1: ANIMACIÓN (UNA VEZ) */
+
+#recuadro1 {
+  left: 30px;
+  position: relative;
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 200px;
+  height: 100px;
+  padding: 4px;
+  animation-name: animacion1;
+  animation-duration: 4s;
+  animation-iteration-count: 1;
+}
+
+@keyframes animacion1 {
+  from {
+      left: 30px;
+      background-color: #ddd;
+  }
+  to {
+      left: 300px;
+      background-color: #f00;
+  }
+}
+
+
+/* EJEMPLO 2: ANIMACIÓN (SE REPITE VARIAS VECES) */
+
+#recuadro2 {
+  left: 30px;
+  position: relative;
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 200px;
+  height: 100px;
+  padding: 4px;
+  animation-name: animacion2;
+  animation-duration: 4s;
+  animation-iteration-count: 3;
+  animation-direction: alternate;
+}
+
+@keyframes animacion2 {
+  from {
+      left: 30px;
+      background-color: #ddd;
+  }
+  to {
+      left: 300px;
+      background-color: #00f;
+  }
+}
+
+
+/* EJEMPLO 3: ANIMACIÓN LINEAL, INFINITA Y CON RETARDO */
+
+#recuadro3 {
+  left: 30px;
+  position: relative;
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 200px;
+  height: 100px;
+  padding: 4px;
+  animation-name: animacion3;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-delay: 2s;
+}
+
+@keyframes animacion3 {
+  from {
+      left: 30px;
+      background-color: #ddd;
+  }
+  to {
+      left: 300px;
+      background-color: #0f0;
+  }
+}
+
+
+/* EJEMPLO 4: ANIMACIÓN PAUSADA Y ACTIVADA CON HOVER */
+
+#recuadro4 {
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 200px;
+  height: 100px;
+  padding: 8px;
+  animation-play-state: paused;
+  animation-name: animacion4;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+#recuadro4:hover {
+  animation-play-state: running;
+}
+
+@keyframes animacion4 {
+  from {
+      border-radius: 20px;
+      background-color: #ddd;
+  }
+  to {
+      border-radius: 50px;
+      background-color: #ff0;
+  }
+}
+
+
+/* EJEMPLO 5: VARIOS KEYFRAMES */
+
+#contenedor {
+  width: 500px;
+  height: 400px;
+  border: 1px solid #ccc;
+}
+
+#recuadro5 {
+  left: 30px;
+  top: 30px;
+  position: relative;
+  border-radius: 20px;
+  background-color: #ddd;
+  width: 100px;
+  height: 100px;
+  padding: 4px;
+  animation-name: animacion5;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes animacion5 {
+  0% {
+      left: 30px;
+      top: 30px;
+  }
+  25% {
+      left: 300px;
+      top: 30px;
+  }
+  50% {
+      left: 300px;
+      top: 200px;
+  }
+  75% {
+      left: 30px;
+      top: 200px;
+  }
+  100% {
+      left: 30px;
+      top: 30px;
+  }
+}
+
+
+/* EJEMPLO 6: ANIMANDO IMÁGENES */
+
+div#niño {
+  box-shadow: 0 0 15px #000;
+  width: 210px;
+  height: 300px;
+  padding: 0;
+  background: url("../images/nino-yoyo.png") no-repeat;
+  background-position: center;
+}
+
+div#yoyo {
+  padding: 0;
+  background: url("../images/yoyo.png") no-repeat;
+  width: 65px;
+  height: 190px;
+  position: relative;
+  left: 145px;
+  top: 100px;
+  animation-name: animacion6;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes animacion6 {
+  from {
+      top: 80px;
+  }
+  to {
+      top: 100px;
+  }
+}
+
+
+/* ESTILOS GENERALES */
+
+body {
+  background: white;
+  margin: 50px;
+}

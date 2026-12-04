@@ -1,23 +1,20 @@
 import csv
 
+precios = {}
 
-with(open("csv/files/productos2.csv", newline="", encoding="utf-8") as productos_archivo,
-     open("csv/files/productos.csv", newline="", encoding="utf-8") as precios_archivo):
-    
-    productos = csv.DictReader(productos_archivo)
-    precios = csv.DictReader(precios_archivo)
+with open("csv/files/productos.csv", newline="", encoding="utf-8") as archivo:
+    lector = csv.DictReader(archivo)
+    for fila in lector:
+        precios[fila["id"]] = fila["precio"]
 
+with open("csv/files/productos2.csv", newline="", encoding="utf-8") as archivo:
+    productos = list(csv.DictReader(archivo))
 
-    precios_dict = {fila["id"]: fila["precio"] for fila in precios}
+with open("csv/files/catalogo.csv", "w", newline="", encoding="utf-8") as archivo:
+    escritor = csv.DictWriter(archivo, fieldnames=["id", "nombre", "precio"])
+    escritor.writeheader()
 
-
-    with open("csv/files/catalogo.csv", mode="w", newline="", encoding="utf-8") as catalogo_archivo:
-        campos = ["id", "nombre", "precio"]
-        escritor = csv.DictWriter(catalogo_archivo, fieldnames=campos)
-        escritor.writeheader()
-
-        for producto in productos:
-            id_producto = producto["id"]
-            if id_producto in precios_dict:
-                producto["precio"] = precios_dict[id_producto]
-                escritor.writerow(producto)
+    for producto in productos:
+        if producto["id"] in precios:
+            producto["precio"] = precios[producto["id"]]
+            escritor.writerow(producto)

@@ -1,0 +1,198 @@
+
+/* EJEMPLO 1 */
+
+.contenedor {
+    width: 300px;
+    height: 275px;
+    border: 1px solid #CCC;
+}
+
+.Figura {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #CCC;
+    opacity: 0.5;
+    background-color: #D2D2D2;
+    color: black;
+    transition: transform 0.6s ease, opacity 0.6s ease, background-color 0.6s ease;
+}
+
+.Figura:hover {
+    transform: rotate(360deg);
+    opacity: 1;
+    background-color: #a0a0aa;
+}
+
+
+/* EJEMPLO 2 */
+
+#ej-transicion-css {
+    width: 200px;
+    background-color: #C00;
+    color: #fff;
+    margin: auto;
+    padding: 10px;
+    transition: width 0.5s ease-out;
+}
+
+#ej-transicion-css:hover {
+    width: 350px;
+    transition: width 0.3s ease-in;
+}
+
+
+/* EJEMPLO 3 */
+
+.ejemplo3 a {
+    padding: 5px 10px;
+    background: #9c3;
+    text-decoration: none;
+    color: #fff;
+    transition: background 1s ease;
+}
+
+.ejemplo3 a:hover {
+    background: #f60;
+}
+
+
+/* EJEMPLO 4 */
+
+.caja1 {
+    margin: 10px;
+    border: 1px solid #CCC;
+    width: 100px;
+    height: 100px;
+    background-color: #FF0000;
+
+    transition-property: width, height, background-color;
+    transition-duration: 0.5s, 1s, 1s;
+    transition-timing-function: ease, ease-out, ease;
+    transition-delay: 0s, 0.5s, 1.5s;
+}
+
+.caja1:hover {
+    width: 200px;
+    height: 200px;
+    background-color: #0000FF;
+}
+
+
+/* EJEMPLO 5 */
+
+#slider {
+    height: 280px;
+}
+
+#slider ul:before {
+    background: rgb(0,153,153);
+    background: linear-gradient(to right, rgb(0,153,153) 0%, rgb(74,153,153) 66%, rgb(106,183,182) 86%, rgb(0,153,153) 99%);
+    border-radius: 30px 0 0 30px;
+    box-shadow: 3px 3px 2px rgba(0, 0, 0, 0.65);
+    content: "";
+    height: 100%;
+    margin-top: -40px;
+    position: absolute;
+    width: 182px;
+    z-index: 100;
+}
+
+#slider ul {
+    list-style: none outside none;
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 40px 0;
+    position: relative;
+    width: 182px;
+}
+
+#slider ul li {
+    height: 40px;
+    width: 182px;
+}
+
+#slider ul li a.menudesplieg {
+    border-bottom: 1px solid #00CFCA;
+    color: white;
+    display: block;
+    font-family: 'Trebuchet MS';
+    font-size: 1.6em;
+    font-style: italic;
+    letter-spacing: -1px;
+    padding-left: 22px;
+    position: absolute;
+    text-decoration: none;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    width: 160px;
+    z-index: 110;
+    transition: color 0.4s ease, padding-left 0.4s ease;
+}
+
+#slider ul li a.menudesplieg:hover {
+    color: #00CFCA;
+    padding-left: 30px;
+}
+
+#slider ul li div {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 0 15px 15px 0;
+    color: white;
+    height: 266px;
+    left: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0 15px 15px;
+    position: absolute;
+    top: 0;
+    transition: 1s left, 1s width, 1s opacity;
+    width: 152px;
+    z-index: 50;
+}
+
+#slider ul li:hover div {
+    left: 182px;
+    width: 300px;
+    opacity: 1;
+}
+
+#slider ul li div h5 {
+    border-bottom: 1px solid #888;
+    color: #009999;
+    font-family: trebuchet ms;
+    font-size: 2.5em;
+    margin: 0 0 5px;
+    text-align: center;
+}
+
+#slider ul li div p {
+    font-family: trebuchet ms;
+    font-size: 1em;
+    font-style: italic;
+    font-weight: normal;
+    overflow: hidden;
+    padding-top: 15px;
+    width: 276px;
+}
+
+#slider ul li div p.desplieg {
+    float: right;
+}
+
+#slider ul li div p.desplieg a {
+    background: #FFFFFF;
+    border-radius: 8px;
+    color: #009999;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: bold;
+    height: 18px;
+    margin: 10px 0;
+    padding: 4px;
+    text-decoration: none;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+#slider ul li div p.desplieg a:hover {
+    background: #009999;
+    color: #FFFFFF;
+}

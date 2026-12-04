@@ -1,17 +1,21 @@
 import csv
 
-with open("csv/files/ventas.csv", newline="", encoding="utf-8") as entrada:
-    lector = csv.DictReader(entrada)
-    columnas = list(lector.fieldnames or []) + ["total"]
+ventas = []
 
-    with open("csv/files/ventas_totales.csv", "w", newline="", encoding="utf-8") as salida:
-        escritor = csv.DictWriter(salida, fieldnames=columnas)
-        escritor.writeheader()
+with open("csv/files/ventas.csv", newline="", encoding="utf-8") as archivo:
+    lector = csv.DictReader(archivo)
 
-        for venta in lector:
-            cantidad = int(venta["cantidad"])
-            precio = float(venta["precio_unitario"])
-            venta["total"] = cantidad * precio
-            escritor.writerow(venta)
+    for venta in lector:
+        cantidad = int(venta["cantidad"])
+        precio = float(venta["precio_unitario"])
+        venta["total"] = cantidad * precio
+        ventas.append(venta)
+
+columnas = ["id", "producto", "cantidad", "precio_unitario", "total"]
+
+with open("csv/files/ventas_totales.csv", "w", newline="", encoding="utf-8") as archivo:
+    escritor = csv.DictWriter(archivo, fieldnames=columnas)
+    escritor.writeheader()
+    escritor.writerows(ventas)
 
 print("Archivo ventas_totales.csv creado.")

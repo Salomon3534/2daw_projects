@@ -1,0 +1,104 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+.page-shell {
+  width: min(100% - 32px, 560px);
+  margin: 48px auto;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.page-shell > p {
+  margin: 0 0 28px;
+  color: #555;
+}
+
+.booking-form,
+.field-group {
+  display: grid;
+  gap: 8px;
+}
+
+.booking-form {
+  gap: 18px;
+}
+
+.field-group label {
+  font-weight: 600;
+}
+
+.field-group input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.field-group input:focus,
+button:focus-visible {
+  outline: 2px solid #39744f;
+  outline-offset: 2px;
+}
+
+.field-group input[aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.field-error,
+.form-result {
+  margin: 0;
+}
+
+.field-error {
+  color: #b42318;
+}
+
+.field-error:empty,
+.form-result:empty {
+  display: none;
+}
+
+button {
+  justify-self: start;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  background: #2f6f4e;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #24583d;
+}
+
+.form-result {
+  color: #24583d;
+}
+
+@media (max-width: 480px) {
+  .page-shell {
+    margin-top: 28px;
+  }
+}

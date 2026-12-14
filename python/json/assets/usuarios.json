@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Ana",
+        "age": 22,
+        "email": "ana@mail.com",
+        "roles": [
+            "admin",
+            "editor"
+        ]
+    },
+    {
+        "name": "Luis",
+        "age": 30,
+        "email": "luis@mail.com",
+        "roles": [
+            "user"
+        ]
+    },
+    {
+        "name": "Marina",
+        "age": 27,
+        "email": "marina@mail.com",
+        "roles": [
+            "user",
+            "editor"
+        ]
+    }
+]

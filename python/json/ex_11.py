@@ -1,6 +1,6 @@
 import json
 
-FILE_PATH = "usuarios.json"
+FILE_PATH = "./assets/usuarios.json"
 
 
 class User:

@@ -30,5 +30,5 @@ if status == 200:
     for i in range(len(pkmn_data)) :
         print(pkmn_data[i] + "\n")
     
-    else:
-        print(f"Error: status {status}")
+else:
+    print(f"Error: status {status}")

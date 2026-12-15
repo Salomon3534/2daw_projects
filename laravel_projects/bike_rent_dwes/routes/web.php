@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\BikeController;
 use App\Http\Controllers\BookingController;
+use App\Http\Controllers\AdminController;
 use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
@@ -39,6 +40,26 @@ Route::middleware('auth')->group(function () {
 
     // Breeze redirige aquí tras login/registro: lo mandamos al catálogo
     Route::get('/dashboard', fn () => redirect()->route('bikes.index'))->name('dashboard');
+
+    Route::get('/admin/panel', [AdminController::class, 'index'])
+        ->middleware('admin')
+        ->name('admin.panel');
+
+    Route::middleware('admin')->prefix('admin/bikes')->name('admin.bikes.')->group(function () {
+        Route::get('/create', [BikeController::class, 'create'])->name('create');
+        Route::post('/', [BikeController::class, 'store'])->name('store');
+        Route::get('/{bike}/edit', [BikeController::class, 'edit'])->name('edit');
+        Route::put('/{bike}', [BikeController::class, 'update'])->name('update');
+        Route::delete('/{bike}', [BikeController::class, 'destroy'])->name('destroy');
+    });
+
+    Route::view('/panel', 'panel.index')
+        ->middleware('minimum.age')
+        ->name('panel');
+
+    Route::view('/high-ages', 'high-ages.index')
+        ->middleware('minimum.age')
+        ->name('high-ages');
 });
 
 // Rutas de autenticación de Breeze (login, registro, logout...)

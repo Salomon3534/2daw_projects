@@ -20,6 +20,7 @@ class BookingController extends Controller
         return view('bookings.index', compact('bookings'));
     }
 
+    // CREATE BOOKING THANKS TO A BIKE
     public function create(Bike $bike)
     {
         if ($bike->status !== 'available') {
@@ -30,6 +31,7 @@ class BookingController extends Controller
         return view('bookings.create', compact('bike'));
     }
 
+    // SAVE BOOKING IN DB
     public function store(Request $request)
     {
         $request->validate([
@@ -87,6 +89,7 @@ class BookingController extends Controller
             ->with('success', '¡Reserva realizada con éxito!');
     }
 
+    // SHOW (SINGLE BOOKING)
     public function show(Booking $booking)
     {
         if ($booking->user_id !== Auth::id()) {

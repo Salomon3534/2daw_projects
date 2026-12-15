@@ -16,15 +16,20 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'b6b991a57620e2fb6b2f66f03fe9ddc2' => __DIR__ . '/..' . '/symfony/string/Resources/functions.php',
         'a4a119a56e50fbb293281d9a48007e0e' => __DIR__ . '/..' . '/symfony/polyfill-php80/bootstrap.php',
         'f598d06aa772fa33d905e87be6398fb1' => __DIR__ . '/..' . '/symfony/polyfill-intl-idn/bootstrap.php',
-        '667aeda72477189d0494fecd327c3641' => __DIR__ . '/..' . '/symfony/var-dumper/Resources/functions/dump.php',
         '5897ea0ac4cccf14d323035e65887801' => __DIR__ . '/..' . '/symfony/polyfill-php82/bootstrap.php',
+        '667aeda72477189d0494fecd327c3641' => __DIR__ . '/..' . '/symfony/var-dumper/Resources/functions/dump.php',
         '35a6ad97d21e794e7e22a17d806652e4' => __DIR__ . '/..' . '/nunomaduro/termwind/src/Functions.php',
+        '47e1160838b5e5a10346ac4084b58c23' => __DIR__ . '/..' . '/laravel/prompts/src/helpers.php',
         '2203a247e6fda86070a5e4e07aed533a' => __DIR__ . '/..' . '/symfony/clock/Resources/now.php',
+        '662a729f963d39afe703c9d9b7ab4a8c' => __DIR__ . '/..' . '/symfony/polyfill-php83/bootstrap.php',
         '09f6b20656683369174dd6fa83b7e5fb' => __DIR__ . '/..' . '/symfony/polyfill-uuid/bootstrap.php',
         'a1105708a18b76903365ca1c4aa61b02' => __DIR__ . '/..' . '/symfony/translation/Resources/functions.php',
         '23dd7ece5822da3d0100ef3deb0ef55f' => __DIR__ . '/..' . '/laravel/agent-detector/src/functions.php',
-        '47e1160838b5e5a10346ac4084b58c23' => __DIR__ . '/..' . '/laravel/prompts/src/helpers.php',
         '6124b4c8570aa390c21fafd04a26c69f' => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy/deep_copy.php',
+        '2a5e5bba4d7a0bb0a6ded8efc32d9710' => __DIR__ . '/..' . '/orchestra/sidekick/src/Eloquent/functions.php',
+        'b4a594f319d5919ec36d5699942321d6' => __DIR__ . '/..' . '/orchestra/sidekick/src/Filesystem/functions.php',
+        'ce3eb9cbcd1a122678681a7fec8dfbf4' => __DIR__ . '/..' . '/orchestra/sidekick/src/Http/functions.php',
+        '26c36baaceab0736027f3a13d83fc1a6' => __DIR__ . '/..' . '/orchestra/sidekick/src/functions.php',
         '801c31d8ed748cfa537fa45402288c95' => __DIR__ . '/..' . '/psy/psysh/src/functions.php',
         'e39a8b23c42d4e1452234d762b03835a' => __DIR__ . '/..' . '/ramsey/uuid/src/functions.php',
         '9d2b9fc6db0f153a0a149fefb182415e' => __DIR__ . '/..' . '/symfony/polyfill-php84/bootstrap.php',
@@ -46,27 +51,28 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
     );
 
     public static $prefixLengthsPsr4 = array (
-        'v' => 
+        'v' =>
         array (
             'voku\\' => 5,
         ),
-        'W' => 
+        'W' =>
         array (
             'Whoops\\' => 7,
         ),
-        'T' => 
+        'T' =>
         array (
             'TijsVerkoyen\\CssToInlineStyles\\' => 31,
             'Tests\\' => 6,
             'Termwind\\' => 9,
         ),
-        'S' => 
+        'S' =>
         array (
             'Symfony\\Polyfill\\Uuid\\' => 22,
             'Symfony\\Polyfill\\Time\\' => 22,
             'Symfony\\Polyfill\\Php86\\' => 23,
             'Symfony\\Polyfill\\Php85\\' => 23,
             'Symfony\\Polyfill\\Php84\\' => 23,
+            'Symfony\\Polyfill\\Php83\\' => 23,
             'Symfony\\Polyfill\\Php82\\' => 23,
             'Symfony\\Polyfill\\Php80\\' => 23,
             'Symfony\\Polyfill\\Mbstring\\' => 26,
@@ -95,12 +101,12 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
             'Symfony\\Component\\Console\\' => 26,
             'Symfony\\Component\\Clock\\' => 24,
         ),
-        'R' => 
+        'R' =>
         array (
             'Ramsey\\Uuid\\' => 12,
             'Ramsey\\Collection\\' => 18,
         ),
-        'P' => 
+        'P' =>
         array (
             'Psy\\' => 4,
             'Psr\\SimpleCache\\' => 16,
@@ -113,17 +119,21 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
             'PhpParser\\' => 10,
             'PhpOption\\' => 10,
         ),
-        'N' => 
+        'O' =>
+        array (
+            'Orchestra\\Sidekick\\' => 19,
+        ),
+        'N' =>
         array (
             'NunoMaduro\\Collision\\' => 21,
             'Nette\\' => 6,
         ),
-        'M' => 
+        'M' =>
         array (
             'Monolog\\' => 8,
             'Mockery\\' => 8,
         ),
-        'L' => 
+        'L' =>
         array (
             'League\\Uri\\' => 11,
             'League\\MimeTypeDetection\\' => 25,
@@ -134,18 +144,22 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
             'Laravel\\Tinker\\' => 15,
             'Laravel\\SerializableClosure\\' => 28,
             'Laravel\\Sail\\' => 13,
+            'Laravel\\Roster\\' => 15,
             'Laravel\\Prompts\\' => 16,
             'Laravel\\Pao\\' => 12,
             'Laravel\\Pail\\' => 13,
+            'Laravel\\Mcp\\Server\\' => 19,
+            'Laravel\\Mcp\\' => 12,
             'Laravel\\Breeze\\' => 15,
+            'Laravel\\Boost\\' => 14,
             'Laravel\\AgentDetector\\' => 22,
         ),
-        'I' => 
+        'I' =>
         array (
             'Illuminate\\Support\\' => 19,
             'Illuminate\\' => 11,
         ),
-        'G' => 
+        'G' =>
         array (
             'GuzzleHttp\\UriTemplate\\' => 23,
             'GuzzleHttp\\Psr7\\' => 16,
@@ -153,16 +167,16 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
             'GuzzleHttp\\' => 11,
             'GrahamCampbell\\ResultType\\' => 26,
         ),
-        'F' => 
+        'F' =>
         array (
             'Fruitcake\\Cors\\' => 15,
             'Faker\\' => 6,
         ),
-        'E' => 
+        'E' =>
         array (
             'Egulias\\EmailValidator\\' => 23,
         ),
-        'D' => 
+        'D' =>
         array (
             'Dotenv\\' => 7,
             'Doctrine\\Inflector\\' => 19,
@@ -172,384 +186,413 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
             'Database\\Seeders\\' => 17,
             'Database\\Factories\\' => 19,
         ),
-        'C' => 
+        'C' =>
         array (
             'Cron\\' => 5,
+            'Composer\\Semver\\' => 16,
             'Carbon\\Doctrine\\' => 16,
             'Carbon\\' => 7,
         ),
-        'B' => 
+        'B' =>
         array (
             'Brick\\Math\\' => 11,
         ),
-        'A' => 
+        'A' =>
         array (
             'App\\' => 4,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'voku\\' => 
+        'voku\\' =>
         array (
             0 => __DIR__ . '/..' . '/voku/portable-ascii/src/voku',
         ),
-        'Whoops\\' => 
+        'Whoops\\' =>
         array (
             0 => __DIR__ . '/..' . '/filp/whoops/src/Whoops',
         ),
-        'TijsVerkoyen\\CssToInlineStyles\\' => 
+        'TijsVerkoyen\\CssToInlineStyles\\' =>
         array (
             0 => __DIR__ . '/..' . '/tijsverkoyen/css-to-inline-styles/src',
         ),
-        'Tests\\' => 
+        'Tests\\' =>
         array (
             0 => __DIR__ . '/../..' . '/tests',
         ),
-        'Termwind\\' => 
+        'Termwind\\' =>
         array (
             0 => __DIR__ . '/..' . '/nunomaduro/termwind/src',
         ),
-        'Symfony\\Polyfill\\Uuid\\' => 
+        'Symfony\\Polyfill\\Uuid\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-uuid',
         ),
-        'Symfony\\Polyfill\\Time\\' => 
+        'Symfony\\Polyfill\\Time\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-time',
         ),
-        'Symfony\\Polyfill\\Php86\\' => 
+        'Symfony\\Polyfill\\Php86\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php86',
         ),
-        'Symfony\\Polyfill\\Php85\\' => 
+        'Symfony\\Polyfill\\Php85\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php85',
         ),
-        'Symfony\\Polyfill\\Php84\\' => 
+        'Symfony\\Polyfill\\Php84\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php84',
         ),
-        'Symfony\\Polyfill\\Php82\\' => 
+        'Symfony\\Polyfill\\Php83\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/symfony/polyfill-php83',
+        ),
+        'Symfony\\Polyfill\\Php82\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php82',
         ),
-        'Symfony\\Polyfill\\Php80\\' => 
+        'Symfony\\Polyfill\\Php80\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-php80',
         ),
-        'Symfony\\Polyfill\\Mbstring\\' => 
+        'Symfony\\Polyfill\\Mbstring\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-mbstring',
         ),
-        'Symfony\\Polyfill\\Intl\\Normalizer\\' => 
+        'Symfony\\Polyfill\\Intl\\Normalizer\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-intl-normalizer',
         ),
-        'Symfony\\Polyfill\\Intl\\Idn\\' => 
+        'Symfony\\Polyfill\\Intl\\Idn\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-intl-idn',
         ),
-        'Symfony\\Polyfill\\Intl\\Grapheme\\' => 
+        'Symfony\\Polyfill\\Intl\\Grapheme\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-intl-grapheme',
         ),
-        'Symfony\\Polyfill\\Ctype\\' => 
+        'Symfony\\Polyfill\\Ctype\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-ctype',
         ),
-        'Symfony\\Contracts\\Translation\\' => 
+        'Symfony\\Contracts\\Translation\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/translation-contracts',
         ),
-        'Symfony\\Contracts\\Service\\' => 
+        'Symfony\\Contracts\\Service\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/service-contracts',
         ),
-        'Symfony\\Contracts\\EventDispatcher\\' => 
+        'Symfony\\Contracts\\EventDispatcher\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/event-dispatcher-contracts',
         ),
-        'Symfony\\Component\\Yaml\\' => 
+        'Symfony\\Component\\Yaml\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/yaml',
         ),
-        'Symfony\\Component\\VarDumper\\' => 
+        'Symfony\\Component\\VarDumper\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/var-dumper',
         ),
-        'Symfony\\Component\\Uid\\' => 
+        'Symfony\\Component\\Uid\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/uid',
         ),
-        'Symfony\\Component\\Translation\\' => 
+        'Symfony\\Component\\Translation\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/translation',
         ),
-        'Symfony\\Component\\String\\' => 
+        'Symfony\\Component\\String\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/string',
         ),
-        'Symfony\\Component\\Routing\\' => 
+        'Symfony\\Component\\Routing\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/routing',
         ),
-        'Symfony\\Component\\Process\\' => 
+        'Symfony\\Component\\Process\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/process',
         ),
-        'Symfony\\Component\\Mime\\' => 
+        'Symfony\\Component\\Mime\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/mime',
         ),
-        'Symfony\\Component\\Mailer\\' => 
+        'Symfony\\Component\\Mailer\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/mailer',
         ),
-        'Symfony\\Component\\HttpKernel\\' => 
+        'Symfony\\Component\\HttpKernel\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/http-kernel',
         ),
-        'Symfony\\Component\\HttpFoundation\\' => 
+        'Symfony\\Component\\HttpFoundation\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/http-foundation',
         ),
-        'Symfony\\Component\\Finder\\' => 
+        'Symfony\\Component\\Finder\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/finder',
         ),
-        'Symfony\\Component\\EventDispatcher\\' => 
+        'Symfony\\Component\\EventDispatcher\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/event-dispatcher',
         ),
-        'Symfony\\Component\\ErrorHandler\\' => 
+        'Symfony\\Component\\ErrorHandler\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/error-handler',
         ),
-        'Symfony\\Component\\CssSelector\\' => 
+        'Symfony\\Component\\CssSelector\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/css-selector',
         ),
-        'Symfony\\Component\\Console\\' => 
+        'Symfony\\Component\\Console\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/console',
         ),
-        'Symfony\\Component\\Clock\\' => 
+        'Symfony\\Component\\Clock\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/clock',
         ),
-        'Ramsey\\Uuid\\' => 
+        'Ramsey\\Uuid\\' =>
         array (
             0 => __DIR__ . '/..' . '/ramsey/uuid/src',
         ),
-        'Ramsey\\Collection\\' => 
+        'Ramsey\\Collection\\' =>
         array (
             0 => __DIR__ . '/..' . '/ramsey/collection/src',
         ),
-        'Psy\\' => 
+        'Psy\\' =>
         array (
             0 => __DIR__ . '/..' . '/psy/psysh/src',
         ),
-        'Psr\\SimpleCache\\' => 
+        'Psr\\SimpleCache\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/simple-cache/src',
         ),
-        'Psr\\Log\\' => 
+        'Psr\\Log\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/log/src',
         ),
-        'Psr\\Http\\Message\\' => 
+        'Psr\\Http\\Message\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-factory/src',
             1 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
-        'Psr\\Http\\Client\\' => 
+        'Psr\\Http\\Client\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-client/src',
         ),
-        'Psr\\EventDispatcher\\' => 
+        'Psr\\EventDispatcher\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/event-dispatcher/src',
         ),
-        'Psr\\Container\\' => 
+        'Psr\\Container\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/container/src',
         ),
-        'Psr\\Clock\\' => 
+        'Psr\\Clock\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/clock/src',
         ),
-        'PhpParser\\' => 
+        'PhpParser\\' =>
         array (
             0 => __DIR__ . '/..' . '/nikic/php-parser/lib/PhpParser',
         ),
-        'PhpOption\\' => 
+        'PhpOption\\' =>
         array (
             0 => __DIR__ . '/..' . '/phpoption/phpoption/src/PhpOption',
         ),
-        'NunoMaduro\\Collision\\' => 
+        'Orchestra\\Sidekick\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/orchestra/sidekick/src',
+        ),
+        'NunoMaduro\\Collision\\' =>
         array (
             0 => __DIR__ . '/..' . '/nunomaduro/collision/src',
         ),
-        'Nette\\' => 
+        'Nette\\' =>
         array (
             0 => __DIR__ . '/..' . '/nette/schema/src',
             1 => __DIR__ . '/..' . '/nette/utils/src',
         ),
-        'Monolog\\' => 
+        'Monolog\\' =>
         array (
             0 => __DIR__ . '/..' . '/monolog/monolog/src/Monolog',
         ),
-        'Mockery\\' => 
+        'Mockery\\' =>
         array (
             0 => __DIR__ . '/..' . '/mockery/mockery/library/Mockery',
         ),
-        'League\\Uri\\' => 
+        'League\\Uri\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/uri',
             1 => __DIR__ . '/..' . '/league/uri-interfaces',
         ),
-        'League\\MimeTypeDetection\\' => 
+        'League\\MimeTypeDetection\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/mime-type-detection/src',
         ),
-        'League\\Flysystem\\Local\\' => 
+        'League\\Flysystem\\Local\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/flysystem-local',
         ),
-        'League\\Flysystem\\' => 
+        'League\\Flysystem\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/flysystem/src',
         ),
-        'League\\Config\\' => 
+        'League\\Config\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/config/src',
         ),
-        'League\\CommonMark\\' => 
+        'League\\CommonMark\\' =>
         array (
             0 => __DIR__ . '/..' . '/league/commonmark/src',
         ),
-        'Laravel\\Tinker\\' => 
+        'Laravel\\Tinker\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/tinker/src',
         ),
-        'Laravel\\SerializableClosure\\' => 
+        'Laravel\\SerializableClosure\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/serializable-closure/src',
         ),
-        'Laravel\\Sail\\' => 
+        'Laravel\\Sail\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/sail/src',
         ),
-        'Laravel\\Prompts\\' => 
+        'Laravel\\Roster\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/laravel/roster/src',
+        ),
+        'Laravel\\Prompts\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/prompts/src',
         ),
-        'Laravel\\Pao\\' => 
+        'Laravel\\Pao\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/pao/src',
         ),
-        'Laravel\\Pail\\' => 
+        'Laravel\\Pail\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/pail/src',
         ),
-        'Laravel\\Breeze\\' => 
+        'Laravel\\Mcp\\Server\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/laravel/mcp/src/Server',
+        ),
+        'Laravel\\Mcp\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/laravel/mcp/src',
+        ),
+        'Laravel\\Breeze\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/breeze/src',
         ),
-        'Laravel\\AgentDetector\\' => 
+        'Laravel\\Boost\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/laravel/boost/src',
+        ),
+        'Laravel\\AgentDetector\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/agent-detector/src',
         ),
-        'Illuminate\\Support\\' => 
+        'Illuminate\\Support\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/framework/src/Illuminate/Macroable',
             1 => __DIR__ . '/..' . '/laravel/framework/src/Illuminate/Collections',
             2 => __DIR__ . '/..' . '/laravel/framework/src/Illuminate/Conditionable',
             3 => __DIR__ . '/..' . '/laravel/framework/src/Illuminate/Reflection',
         ),
-        'Illuminate\\' => 
+        'Illuminate\\' =>
         array (
             0 => __DIR__ . '/..' . '/laravel/framework/src/Illuminate',
         ),
-        'GuzzleHttp\\UriTemplate\\' => 
+        'GuzzleHttp\\UriTemplate\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/uri-template/src',
         ),
-        'GuzzleHttp\\Psr7\\' => 
+        'GuzzleHttp\\Psr7\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/psr7/src',
         ),
-        'GuzzleHttp\\Promise\\' => 
+        'GuzzleHttp\\Promise\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/promises/src',
         ),
-        'GuzzleHttp\\' => 
+        'GuzzleHttp\\' =>
         array (
             0 => __DIR__ . '/..' . '/guzzlehttp/guzzle/src',
         ),
-        'GrahamCampbell\\ResultType\\' => 
+        'GrahamCampbell\\ResultType\\' =>
         array (
             0 => __DIR__ . '/..' . '/graham-campbell/result-type/src',
         ),
-        'Fruitcake\\Cors\\' => 
+        'Fruitcake\\Cors\\' =>
         array (
             0 => __DIR__ . '/..' . '/fruitcake/php-cors/src',
         ),
-        'Faker\\' => 
+        'Faker\\' =>
         array (
             0 => __DIR__ . '/..' . '/fakerphp/faker/src/Faker',
         ),
-        'Egulias\\EmailValidator\\' => 
+        'Egulias\\EmailValidator\\' =>
         array (
             0 => __DIR__ . '/..' . '/egulias/email-validator/src',
         ),
-        'Dotenv\\' => 
+        'Dotenv\\' =>
         array (
             0 => __DIR__ . '/..' . '/vlucas/phpdotenv/src',
         ),
-        'Doctrine\\Inflector\\' => 
+        'Doctrine\\Inflector\\' =>
         array (
             0 => __DIR__ . '/..' . '/doctrine/inflector/src',
         ),
-        'Doctrine\\Common\\Lexer\\' => 
+        'Doctrine\\Common\\Lexer\\' =>
         array (
             0 => __DIR__ . '/..' . '/doctrine/lexer/src',
         ),
-        'Dflydev\\DotAccessData\\' => 
+        'Dflydev\\DotAccessData\\' =>
         array (
             0 => __DIR__ . '/..' . '/dflydev/dot-access-data/src',
         ),
-        'DeepCopy\\' => 
+        'DeepCopy\\' =>
         array (
             0 => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy',
         ),
-        'Database\\Seeders\\' => 
+        'Database\\Seeders\\' =>
         array (
             0 => __DIR__ . '/../..' . '/database/seeders',
             1 => __DIR__ . '/..' . '/laravel/pint/database/seeders',
         ),
-        'Database\\Factories\\' => 
+        'Database\\Factories\\' =>
         array (
             0 => __DIR__ . '/../..' . '/database/factories',
             1 => __DIR__ . '/..' . '/laravel/pint/database/factories',
         ),
-        'Cron\\' => 
+        'Cron\\' =>
         array (
             0 => __DIR__ . '/..' . '/dragonmantank/cron-expression/src/Cron',
         ),
-        'Carbon\\Doctrine\\' => 
+        'Composer\\Semver\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/composer/semver/src',
+        ),
+        'Carbon\\Doctrine\\' =>
         array (
             0 => __DIR__ . '/..' . '/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine',
         ),
-        'Carbon\\' => 
+        'Carbon\\' =>
         array (
             0 => __DIR__ . '/..' . '/nesbot/carbon/src/Carbon',
         ),
-        'Brick\\Math\\' => 
+        'Brick\\Math\\' =>
         array (
             0 => __DIR__ . '/..' . '/brick/math/src',
         ),
-        'App\\' => 
+        'App\\' =>
         array (
             0 => __DIR__ . '/../..' . '/app',
             1 => __DIR__ . '/..' . '/laravel/pint/app',
@@ -558,6 +601,8 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
 
     public static $classMap = array (
         'AllowDynamicProperties' => __DIR__ . '/..' . '/symfony/polyfill-php82/Resources/stubs/AllowDynamicProperties.php',
+        'App\\Enums\\UserRole' => __DIR__ . '/../..' . '/app/Enums/UserRole.php',
+        'App\\Http\\Controllers\\AdminController' => __DIR__ . '/../..' . '/app/Http/Controllers/AdminController.php',
         'App\\Http\\Controllers\\Auth\\AuthenticatedSessionController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/AuthenticatedSessionController.php',
         'App\\Http\\Controllers\\Auth\\ConfirmablePasswordController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
         'App\\Http\\Controllers\\Auth\\EmailVerificationNotificationController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
@@ -571,6 +616,8 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'App\\Http\\Controllers\\BookingController' => __DIR__ . '/../..' . '/app/Http/Controllers/BookingController.php',
         'App\\Http\\Controllers\\Controller' => __DIR__ . '/../..' . '/app/Http/Controllers/Controller.php',
         'App\\Http\\Controllers\\ProfileController' => __DIR__ . '/../..' . '/app/Http/Controllers/ProfileController.php',
+        'App\\Http\\Middleware\\MinimumAge' => __DIR__ . '/../..' . '/app/Http/Middleware/MinimumAge.php',
+        'App\\Http\\Middleware\\VerifyAdmin' => __DIR__ . '/../..' . '/app/Http/Middleware/VerifyAdmin.php',
         'App\\Http\\Requests\\Auth\\LoginRequest' => __DIR__ . '/../..' . '/app/Http/Requests/Auth/LoginRequest.php',
         'App\\Http\\Requests\\ProfileUpdateRequest' => __DIR__ . '/../..' . '/app/Http/Requests/ProfileUpdateRequest.php',
         'App\\Models\\Bike' => __DIR__ . '/../..' . '/app/Models/Bike.php',
@@ -703,6 +750,18 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Carbon\\WeekDay' => __DIR__ . '/..' . '/nesbot/carbon/src/Carbon/WeekDay.php',
         'Carbon\\WrapperClock' => __DIR__ . '/..' . '/nesbot/carbon/src/Carbon/WrapperClock.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
+        'Composer\\Semver\\Comparator' => __DIR__ . '/..' . '/composer/semver/src/Comparator.php',
+        'Composer\\Semver\\CompilingMatcher' => __DIR__ . '/..' . '/composer/semver/src/CompilingMatcher.php',
+        'Composer\\Semver\\Constraint\\Bound' => __DIR__ . '/..' . '/composer/semver/src/Constraint/Bound.php',
+        'Composer\\Semver\\Constraint\\Constraint' => __DIR__ . '/..' . '/composer/semver/src/Constraint/Constraint.php',
+        'Composer\\Semver\\Constraint\\ConstraintInterface' => __DIR__ . '/..' . '/composer/semver/src/Constraint/ConstraintInterface.php',
+        'Composer\\Semver\\Constraint\\MatchAllConstraint' => __DIR__ . '/..' . '/composer/semver/src/Constraint/MatchAllConstraint.php',
+        'Composer\\Semver\\Constraint\\MatchNoneConstraint' => __DIR__ . '/..' . '/composer/semver/src/Constraint/MatchNoneConstraint.php',
+        'Composer\\Semver\\Constraint\\MultiConstraint' => __DIR__ . '/..' . '/composer/semver/src/Constraint/MultiConstraint.php',
+        'Composer\\Semver\\Interval' => __DIR__ . '/..' . '/composer/semver/src/Interval.php',
+        'Composer\\Semver\\Intervals' => __DIR__ . '/..' . '/composer/semver/src/Intervals.php',
+        'Composer\\Semver\\Semver' => __DIR__ . '/..' . '/composer/semver/src/Semver.php',
+        'Composer\\Semver\\VersionParser' => __DIR__ . '/..' . '/composer/semver/src/VersionParser.php',
         'Cron\\AbstractField' => __DIR__ . '/..' . '/dragonmantank/cron-expression/src/Cron/AbstractField.php',
         'Cron\\CronExpression' => __DIR__ . '/..' . '/dragonmantank/cron-expression/src/Cron/CronExpression.php',
         'Cron\\DayOfMonthField' => __DIR__ . '/..' . '/dragonmantank/cron-expression/src/Cron/DayOfMonthField.php',
@@ -719,6 +778,15 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Database\\Seeders\\BikeSeeder' => __DIR__ . '/../..' . '/database/seeders/BikeSeeder.php',
         'Database\\Seeders\\BookingSeeder' => __DIR__ . '/../..' . '/database/seeders/BookingSeeder.php',
         'Database\\Seeders\\DatabaseSeeder' => __DIR__ . '/../..' . '/database/seeders/DatabaseSeeder.php',
+        'DateError' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateError.php',
+        'DateException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateException.php',
+        'DateInvalidOperationException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateInvalidOperationException.php',
+        'DateInvalidTimeZoneException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateInvalidTimeZoneException.php',
+        'DateMalformedIntervalStringException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateMalformedIntervalStringException.php',
+        'DateMalformedPeriodStringException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateMalformedPeriodStringException.php',
+        'DateMalformedStringException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateMalformedStringException.php',
+        'DateObjectError' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateObjectError.php',
+        'DateRangeError' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateRangeError.php',
         'DeepCopy\\DeepCopy' => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy/DeepCopy.php',
         'DeepCopy\\Exception\\CloneException' => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy/Exception/CloneException.php',
         'DeepCopy\\Exception\\PropertyException' => __DIR__ . '/..' . '/myclabs/deep-copy/src/DeepCopy/Exception/PropertyException.php',
@@ -3302,12 +3370,302 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Laravel\\AgentDetector\\AgentDetector' => __DIR__ . '/..' . '/laravel/agent-detector/src/AgentDetector.php',
         'Laravel\\AgentDetector\\AgentResult' => __DIR__ . '/..' . '/laravel/agent-detector/src/AgentResult.php',
         'Laravel\\AgentDetector\\KnownAgent' => __DIR__ . '/..' . '/laravel/agent-detector/src/KnownAgent.php',
+        'Laravel\\Boost\\Boost' => __DIR__ . '/..' . '/laravel/boost/src/Boost.php',
+        'Laravel\\Boost\\BoostManager' => __DIR__ . '/..' . '/laravel/boost/src/BoostManager.php',
+        'Laravel\\Boost\\BoostServiceProvider' => __DIR__ . '/..' . '/laravel/boost/src/BoostServiceProvider.php',
+        'Laravel\\Boost\\Concerns\\DisplayHelper' => __DIR__ . '/..' . '/laravel/boost/src/Concerns/DisplayHelper.php',
+        'Laravel\\Boost\\Concerns\\MakesHttpRequests' => __DIR__ . '/..' . '/laravel/boost/src/Concerns/MakesHttpRequests.php',
+        'Laravel\\Boost\\Concerns\\ReadsLogs' => __DIR__ . '/..' . '/laravel/boost/src/Concerns/ReadsLogs.php',
+        'Laravel\\Boost\\Concerns\\RendersBladeGuidelines' => __DIR__ . '/..' . '/laravel/boost/src/Concerns/RendersBladeGuidelines.php',
+        'Laravel\\Boost\\Concerns\\ReportsSkillParseFailures' => __DIR__ . '/..' . '/laravel/boost/src/Concerns/ReportsSkillParseFailures.php',
+        'Laravel\\Boost\\Console\\AddSkillCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/AddSkillCommand.php',
+        'Laravel\\Boost\\Console\\Enums\\Theme' => __DIR__ . '/..' . '/laravel/boost/src/Console/Enums/Theme.php',
+        'Laravel\\Boost\\Console\\ExecuteToolCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/ExecuteToolCommand.php',
+        'Laravel\\Boost\\Console\\InstallCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/InstallCommand.php',
+        'Laravel\\Boost\\Console\\ListSkillCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/ListSkillCommand.php',
+        'Laravel\\Boost\\Console\\RulesIndexCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/RulesIndexCommand.php',
+        'Laravel\\Boost\\Console\\StartCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/StartCommand.php',
+        'Laravel\\Boost\\Console\\UpdateCommand' => __DIR__ . '/..' . '/laravel/boost/src/Console/UpdateCommand.php',
+        'Laravel\\Boost\\Contracts\\SupportsGuidelines' => __DIR__ . '/..' . '/laravel/boost/src/Contracts/SupportsGuidelines.php',
+        'Laravel\\Boost\\Contracts\\SupportsMcp' => __DIR__ . '/..' . '/laravel/boost/src/Contracts/SupportsMcp.php',
+        'Laravel\\Boost\\Contracts\\SupportsSkills' => __DIR__ . '/..' . '/laravel/boost/src/Contracts/SupportsSkills.php',
+        'Laravel\\Boost\\Install\\AgentsDetector' => __DIR__ . '/..' . '/laravel/boost/src/Install/AgentsDetector.php',
+        'Laravel\\Boost\\Install\\Agents\\Agent' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Agent.php',
+        'Laravel\\Boost\\Install\\Agents\\Amp' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Amp.php',
+        'Laravel\\Boost\\Install\\Agents\\Antigravity' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Antigravity.php',
+        'Laravel\\Boost\\Install\\Agents\\ClaudeCode' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/ClaudeCode.php',
+        'Laravel\\Boost\\Install\\Agents\\Codex' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Codex.php',
+        'Laravel\\Boost\\Install\\Agents\\Copilot' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Copilot.php',
+        'Laravel\\Boost\\Install\\Agents\\Cursor' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Cursor.php',
+        'Laravel\\Boost\\Install\\Agents\\Factory' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Factory.php',
+        'Laravel\\Boost\\Install\\Agents\\GrokBuild' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/GrokBuild.php',
+        'Laravel\\Boost\\Install\\Agents\\Junie' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Junie.php',
+        'Laravel\\Boost\\Install\\Agents\\Kiro' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Kiro.php',
+        'Laravel\\Boost\\Install\\Agents\\OpenCode' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/OpenCode.php',
+        'Laravel\\Boost\\Install\\Agents\\Pi' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Pi.php',
+        'Laravel\\Boost\\Install\\Agents\\Zed' => __DIR__ . '/..' . '/laravel/boost/src/Install/Agents/Zed.php',
+        'Laravel\\Boost\\Install\\Assists\\Inertia' => __DIR__ . '/..' . '/laravel/boost/src/Install/Assists/Inertia.php',
+        'Laravel\\Boost\\Install\\Concerns\\DiscoverPackagePaths' => __DIR__ . '/..' . '/laravel/boost/src/Install/Concerns/DiscoverPackagePaths.php',
+        'Laravel\\Boost\\Install\\Contracts\\DetectionStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Contracts/DetectionStrategy.php',
+        'Laravel\\Boost\\Install\\Detection\\CommandDetectionStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Detection/CommandDetectionStrategy.php',
+        'Laravel\\Boost\\Install\\Detection\\CompositeDetectionStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Detection/CompositeDetectionStrategy.php',
+        'Laravel\\Boost\\Install\\Detection\\DetectionStrategyFactory' => __DIR__ . '/..' . '/laravel/boost/src/Install/Detection/DetectionStrategyFactory.php',
+        'Laravel\\Boost\\Install\\Detection\\DirectoryDetectionStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Detection/DirectoryDetectionStrategy.php',
+        'Laravel\\Boost\\Install\\Detection\\FileDetectionStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Detection/FileDetectionStrategy.php',
+        'Laravel\\Boost\\Install\\Enums\\McpInstallationStrategy' => __DIR__ . '/..' . '/laravel/boost/src/Install/Enums/McpInstallationStrategy.php',
+        'Laravel\\Boost\\Install\\Enums\\Platform' => __DIR__ . '/..' . '/laravel/boost/src/Install/Enums/Platform.php',
+        'Laravel\\Boost\\Install\\GuidelineAssist' => __DIR__ . '/..' . '/laravel/boost/src/Install/GuidelineAssist.php',
+        'Laravel\\Boost\\Install\\GuidelineComposer' => __DIR__ . '/..' . '/laravel/boost/src/Install/GuidelineComposer.php',
+        'Laravel\\Boost\\Install\\GuidelineConfig' => __DIR__ . '/..' . '/laravel/boost/src/Install/GuidelineConfig.php',
+        'Laravel\\Boost\\Install\\GuidelineWriter' => __DIR__ . '/..' . '/laravel/boost/src/Install/GuidelineWriter.php',
+        'Laravel\\Boost\\Install\\Herd' => __DIR__ . '/..' . '/laravel/boost/src/Install/Herd.php',
+        'Laravel\\Boost\\Install\\MarkdownFormatter' => __DIR__ . '/..' . '/laravel/boost/src/Install/MarkdownFormatter.php',
+        'Laravel\\Boost\\Install\\McpWriter' => __DIR__ . '/..' . '/laravel/boost/src/Install/McpWriter.php',
+        'Laravel\\Boost\\Install\\Mcp\\FileWriter' => __DIR__ . '/..' . '/laravel/boost/src/Install/Mcp/FileWriter.php',
+        'Laravel\\Boost\\Install\\Mcp\\TomlFileWriter' => __DIR__ . '/..' . '/laravel/boost/src/Install/Mcp/TomlFileWriter.php',
+        'Laravel\\Boost\\Install\\Nightwatch' => __DIR__ . '/..' . '/laravel/boost/src/Install/Nightwatch.php',
+        'Laravel\\Boost\\Install\\RuleComposer' => __DIR__ . '/..' . '/laravel/boost/src/Install/RuleComposer.php',
+        'Laravel\\Boost\\Install\\Sail' => __DIR__ . '/..' . '/laravel/boost/src/Install/Sail.php',
+        'Laravel\\Boost\\Install\\Skill' => __DIR__ . '/..' . '/laravel/boost/src/Install/Skill.php',
+        'Laravel\\Boost\\Install\\SkillComposer' => __DIR__ . '/..' . '/laravel/boost/src/Install/SkillComposer.php',
+        'Laravel\\Boost\\Install\\SkillWriter' => __DIR__ . '/..' . '/laravel/boost/src/Install/SkillWriter.php',
+        'Laravel\\Boost\\Install\\ThirdPartyPackage' => __DIR__ . '/..' . '/laravel/boost/src/Install/ThirdPartyPackage.php',
+        'Laravel\\Boost\\Mcp\\Boost' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Boost.php',
+        'Laravel\\Boost\\Mcp\\Methods\\CallToolWithExecutor' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Methods/CallToolWithExecutor.php',
+        'Laravel\\Boost\\Mcp\\Prompts\\LaravelCodeSimplifier\\LaravelCodeSimplifier' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Prompts/LaravelCodeSimplifier/LaravelCodeSimplifier.php',
+        'Laravel\\Boost\\Mcp\\Prompts\\UpgradeAiSdkv1\\UpgradeAiSdkV1' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Prompts/UpgradeAiSdkv1/UpgradeAiSdkV1.php',
+        'Laravel\\Boost\\Mcp\\Prompts\\UpgradeInertiav3\\UpgradeInertiaV3' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Prompts/UpgradeInertiav3/UpgradeInertiaV3.php',
+        'Laravel\\Boost\\Mcp\\Prompts\\UpgradeLaravelv13\\UpgradeLaravelV13' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Prompts/UpgradeLaravelv13/UpgradeLaravelV13.php',
+        'Laravel\\Boost\\Mcp\\Prompts\\UpgradeLivewirev4\\UpgradeLivewireV4' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Prompts/UpgradeLivewirev4/UpgradeLivewireV4.php',
+        'Laravel\\Boost\\Mcp\\Resources\\ApplicationInfo' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Resources/ApplicationInfo.php',
+        'Laravel\\Boost\\Mcp\\ToolExecutor' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/ToolExecutor.php',
+        'Laravel\\Boost\\Mcp\\ToolRegistry' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/ToolRegistry.php',
+        'Laravel\\Boost\\Mcp\\Tools\\BrowserLogs' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/BrowserLogs.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseConnections' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseConnections.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseQuery' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseQuery.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\DatabaseSchemaDriver' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/DatabaseSchemaDriver.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\MySQLSchemaDriver' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/MySQLSchemaDriver.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\NullSchemaDriver' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/NullSchemaDriver.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\PostgreSQLSchemaDriver' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/PostgreSQLSchemaDriver.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\SQLiteSchemaDriver' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/SQLiteSchemaDriver.php',
+        'Laravel\\Boost\\Mcp\\Tools\\DatabaseSchema\\SchemaDriverFactory' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/DatabaseSchema/SchemaDriverFactory.php',
+        'Laravel\\Boost\\Mcp\\Tools\\GetAbsoluteUrl' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/GetAbsoluteUrl.php',
+        'Laravel\\Boost\\Mcp\\Tools\\LastError' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/LastError.php',
+        'Laravel\\Boost\\Mcp\\Tools\\ReadLogEntries' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/ReadLogEntries.php',
+        'Laravel\\Boost\\Mcp\\Tools\\RecordRule' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/RecordRule.php',
+        'Laravel\\Boost\\Mcp\\Tools\\SearchDocs' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/SearchDocs.php',
+        'Laravel\\Boost\\Mcp\\Tools\\Tinker' => __DIR__ . '/..' . '/laravel/boost/src/Mcp/Tools/Tinker.php',
+        'Laravel\\Boost\\Middleware\\InjectBoost' => __DIR__ . '/..' . '/laravel/boost/src/Middleware/InjectBoost.php',
+        'Laravel\\Boost\\Rules\\RuleFrontmatter' => __DIR__ . '/..' . '/laravel/boost/src/Rules/RuleFrontmatter.php',
+        'Laravel\\Boost\\Rules\\RuleRepository' => __DIR__ . '/..' . '/laravel/boost/src/Rules/RuleRepository.php',
+        'Laravel\\Boost\\Services\\BrowserLogger' => __DIR__ . '/..' . '/laravel/boost/src/Services/BrowserLogger.php',
+        'Laravel\\Boost\\Skills\\Remote\\AuditResult' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/AuditResult.php',
+        'Laravel\\Boost\\Skills\\Remote\\GitHubRepository' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/GitHubRepository.php',
+        'Laravel\\Boost\\Skills\\Remote\\GitHubSkillProvider' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/GitHubSkillProvider.php',
+        'Laravel\\Boost\\Skills\\Remote\\RemoteSkill' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/RemoteSkill.php',
+        'Laravel\\Boost\\Skills\\Remote\\Risk' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/Risk.php',
+        'Laravel\\Boost\\Skills\\Remote\\SkillAuditor' => __DIR__ . '/..' . '/laravel/boost/src/Skills/Remote/SkillAuditor.php',
+        'Laravel\\Boost\\Support\\CommandNormalizer' => __DIR__ . '/..' . '/laravel/boost/src/Support/CommandNormalizer.php',
+        'Laravel\\Boost\\Support\\Composer' => __DIR__ . '/..' . '/laravel/boost/src/Support/Composer.php',
+        'Laravel\\Boost\\Support\\Config' => __DIR__ . '/..' . '/laravel/boost/src/Support/Config.php',
+        'Laravel\\Boost\\Support\\Fences' => __DIR__ . '/..' . '/laravel/boost/src/Support/Fences.php',
+        'Laravel\\Boost\\Support\\Npm' => __DIR__ . '/..' . '/laravel/boost/src/Support/Npm.php',
+        'Laravel\\Boost\\Support\\PackageRegistry' => __DIR__ . '/..' . '/laravel/boost/src/Support/PackageRegistry.php',
+        'Laravel\\Boost\\Support\\RenderFailures' => __DIR__ . '/..' . '/laravel/boost/src/Support/RenderFailures.php',
+        'Laravel\\Boost\\Support\\SkillParseFailures' => __DIR__ . '/..' . '/laravel/boost/src/Support/SkillParseFailures.php',
+        'Laravel\\Boost\\Support\\TestbenchProjectManager' => __DIR__ . '/..' . '/laravel/boost/src/Support/TestbenchProjectManager.php',
+        'Laravel\\Boost\\Support\\Workspace' => __DIR__ . '/..' . '/laravel/boost/src/Support/Workspace.php',
         'Laravel\\Breeze\\BreezeServiceProvider' => __DIR__ . '/..' . '/laravel/breeze/src/BreezeServiceProvider.php',
         'Laravel\\Breeze\\Console\\InstallCommand' => __DIR__ . '/..' . '/laravel/breeze/src/Console/InstallCommand.php',
         'Laravel\\Breeze\\Console\\InstallsApiStack' => __DIR__ . '/..' . '/laravel/breeze/src/Console/InstallsApiStack.php',
         'Laravel\\Breeze\\Console\\InstallsBladeStack' => __DIR__ . '/..' . '/laravel/breeze/src/Console/InstallsBladeStack.php',
         'Laravel\\Breeze\\Console\\InstallsInertiaStacks' => __DIR__ . '/..' . '/laravel/breeze/src/Console/InstallsInertiaStacks.php',
         'Laravel\\Breeze\\Console\\InstallsLivewireStack' => __DIR__ . '/..' . '/laravel/breeze/src/Console/InstallsLivewireStack.php',
+        'Laravel\\Mcp\\Client' => __DIR__ . '/..' . '/laravel/mcp/src/Client.php',
+        'Laravel\\Mcp\\Client\\ClientManager' => __DIR__ . '/..' . '/laravel/mcp/src/Client/ClientManager.php',
+        'Laravel\\Mcp\\Client\\Contracts\\Method' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Contracts/Method.php',
+        'Laravel\\Mcp\\Client\\Contracts\\MirrorsParameters' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Contracts/MirrorsParameters.php',
+        'Laravel\\Mcp\\Client\\Contracts\\Transport' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Contracts/Transport.php',
+        'Laravel\\Mcp\\Client\\Contracts\\UsesProtocol' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Contracts/UsesProtocol.php',
+        'Laravel\\Mcp\\Client\\Exceptions\\AuthorizationRequiredException' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Exceptions/AuthorizationRequiredException.php',
+        'Laravel\\Mcp\\Client\\Exceptions\\OAuthException' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Exceptions/OAuthException.php',
+        'Laravel\\Mcp\\Client\\Exceptions\\TimeoutException' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Exceptions/TimeoutException.php',
+        'Laravel\\Mcp\\Client\\Exceptions\\TransportException' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Exceptions/TransportException.php',
+        'Laravel\\Mcp\\Client\\Methods\\Concerns\\PaginatesList' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Concerns/PaginatesList.php',
+        'Laravel\\Mcp\\Client\\Methods\\Discover' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Discover.php',
+        'Laravel\\Mcp\\Client\\Methods\\Initialize' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Initialize.php',
+        'Laravel\\Mcp\\Client\\Methods\\Ping' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Ping.php',
+        'Laravel\\Mcp\\Client\\Methods\\Prompts\\GetPrompt' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Prompts/GetPrompt.php',
+        'Laravel\\Mcp\\Client\\Methods\\Prompts\\ListPrompts' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Prompts/ListPrompts.php',
+        'Laravel\\Mcp\\Client\\Methods\\Resources\\ListResources' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Resources/ListResources.php',
+        'Laravel\\Mcp\\Client\\Methods\\Resources\\ReadResource' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Resources/ReadResource.php',
+        'Laravel\\Mcp\\Client\\Methods\\Tools\\CallTool' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Tools/CallTool.php',
+        'Laravel\\Mcp\\Client\\Methods\\Tools\\ListTools' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Methods/Tools/ListTools.php',
+        'Laravel\\Mcp\\Client\\NegotiatedConnection' => __DIR__ . '/..' . '/laravel/mcp/src/Client/NegotiatedConnection.php',
+        'Laravel\\Mcp\\Client\\OAuth\\AuthServerDiscovery' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/AuthServerDiscovery.php',
+        'Laravel\\Mcp\\Client\\OAuth\\AuthServerMetadata' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/AuthServerMetadata.php',
+        'Laravel\\Mcp\\Client\\OAuth\\ClientRegistration' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/ClientRegistration.php',
+        'Laravel\\Mcp\\Client\\OAuth\\Concerns\\InteractsWithOAuthEndpoints' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/Concerns/InteractsWithOAuthEndpoints.php',
+        'Laravel\\Mcp\\Client\\OAuth\\DiscoveryResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/DiscoveryResult.php',
+        'Laravel\\Mcp\\Client\\OAuth\\DynamicClientRegistration' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/DynamicClientRegistration.php',
+        'Laravel\\Mcp\\Client\\OAuth\\Enums\\TokenEndpointAuthMethod' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/Enums/TokenEndpointAuthMethod.php',
+        'Laravel\\Mcp\\Client\\OAuth\\OAuthClient' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/OAuthClient.php',
+        'Laravel\\Mcp\\Client\\OAuth\\OAuthConfig' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/OAuthConfig.php',
+        'Laravel\\Mcp\\Client\\OAuth\\OAuthRouteRegistrar' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/OAuthRouteRegistrar.php',
+        'Laravel\\Mcp\\Client\\OAuth\\Pkce' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/Pkce.php',
+        'Laravel\\Mcp\\Client\\OAuth\\TokenSet' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/TokenSet.php',
+        'Laravel\\Mcp\\Client\\OAuth\\WwwAuthenticateChallenge' => __DIR__ . '/..' . '/laravel/mcp/src/Client/OAuth/WwwAuthenticateChallenge.php',
+        'Laravel\\Mcp\\Client\\Primitives\\Prompt' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Primitives/Prompt.php',
+        'Laravel\\Mcp\\Client\\Primitives\\Resource' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Primitives/Resource.php',
+        'Laravel\\Mcp\\Client\\Primitives\\Tool' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Primitives/Tool.php',
+        'Laravel\\Mcp\\Client\\Protocol' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Protocol.php',
+        'Laravel\\Mcp\\Client\\ResponseCache' => __DIR__ . '/..' . '/laravel/mcp/src/Client/ResponseCache.php',
+        'Laravel\\Mcp\\Client\\Schema\\DiscoverResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Schema/DiscoverResult.php',
+        'Laravel\\Mcp\\Client\\Schema\\InitializeResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Schema/InitializeResult.php',
+        'Laravel\\Mcp\\Client\\Schema\\PromptResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Schema/PromptResult.php',
+        'Laravel\\Mcp\\Client\\Schema\\ResourceReadResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Schema/ResourceReadResult.php',
+        'Laravel\\Mcp\\Client\\Schema\\ToolResult' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Schema/ToolResult.php',
+        'Laravel\\Mcp\\Client\\Transport\\HttpTransport' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Transport/HttpTransport.php',
+        'Laravel\\Mcp\\Client\\Transport\\StdioTransport' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Transport/StdioTransport.php',
+        'Laravel\\Mcp\\Client\\Transport\\TransportFactory' => __DIR__ . '/..' . '/laravel/mcp/src/Client/Transport/TransportFactory.php',
+        'Laravel\\Mcp\\Console\\Commands\\InspectorCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/InspectorCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakeAppResourceCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakeAppResourceCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakePromptCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakePromptCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakeResourceCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakeResourceCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakeServerCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakeServerCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakeSkillCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakeSkillCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\MakeToolCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/MakeToolCommand.php',
+        'Laravel\\Mcp\\Console\\Commands\\StartCommand' => __DIR__ . '/..' . '/laravel/mcp/src/Console/Commands/StartCommand.php',
+        'Laravel\\Mcp\\Enums\\CacheScope' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/CacheScope.php',
+        'Laravel\\Mcp\\Enums\\ErrorCode' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/ErrorCode.php',
+        'Laravel\\Mcp\\Enums\\Extension' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/Extension.php',
+        'Laravel\\Mcp\\Enums\\IconTheme' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/IconTheme.php',
+        'Laravel\\Mcp\\Enums\\MetaKey' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/MetaKey.php',
+        'Laravel\\Mcp\\Enums\\ProtocolHandshake' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/ProtocolHandshake.php',
+        'Laravel\\Mcp\\Enums\\ProtocolVersion' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/ProtocolVersion.php',
+        'Laravel\\Mcp\\Enums\\RequestHeader' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/RequestHeader.php',
+        'Laravel\\Mcp\\Enums\\Role' => __DIR__ . '/..' . '/laravel/mcp/src/Enums/Role.php',
+        'Laravel\\Mcp\\Exceptions\\ClientException' => __DIR__ . '/..' . '/laravel/mcp/src/Exceptions/ClientException.php',
+        'Laravel\\Mcp\\Exceptions\\JsonRpcException' => __DIR__ . '/..' . '/laravel/mcp/src/Exceptions/JsonRpcException.php',
+        'Laravel\\Mcp\\Exceptions\\MirroredParameterException' => __DIR__ . '/..' . '/laravel/mcp/src/Exceptions/MirroredParameterException.php',
+        'Laravel\\Mcp\\Exceptions\\NotImplementedException' => __DIR__ . '/..' . '/laravel/mcp/src/Exceptions/NotImplementedException.php',
+        'Laravel\\Mcp\\Exceptions\\SessionExpiredException' => __DIR__ . '/..' . '/laravel/mcp/src/Exceptions/SessionExpiredException.php',
+        'Laravel\\Mcp\\Facades\\Mcp' => __DIR__ . '/..' . '/laravel/mcp/src/Facades/Mcp.php',
+        'Laravel\\Mcp\\Request' => __DIR__ . '/..' . '/laravel/mcp/src/Request.php',
+        'Laravel\\Mcp\\Response' => __DIR__ . '/..' . '/laravel/mcp/src/Response.php',
+        'Laravel\\Mcp\\ResponseFactory' => __DIR__ . '/..' . '/laravel/mcp/src/ResponseFactory.php',
+        'Laravel\\Mcp\\Schema\\Icon' => __DIR__ . '/..' . '/laravel/mcp/src/Schema/Icon.php',
+        'Laravel\\Mcp\\Schema\\Implementation' => __DIR__ . '/..' . '/laravel/mcp/src/Schema/Implementation.php',
+        'Laravel\\Mcp\\Server' => __DIR__ . '/..' . '/laravel/mcp/src/Server.php',
+        'Laravel\\Mcp\\Server\\Annotations\\Annotation' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Annotations/Annotation.php',
+        'Laravel\\Mcp\\Server\\Annotations\\Audience' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Annotations/Audience.php',
+        'Laravel\\Mcp\\Server\\Annotations\\LastModified' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Annotations/LastModified.php',
+        'Laravel\\Mcp\\Server\\Annotations\\Priority' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Annotations/Priority.php',
+        'Laravel\\Mcp\\Server\\AppResource' => __DIR__ . '/..' . '/laravel/mcp/src/Server/AppResource.php',
+        'Laravel\\Mcp\\Server\\Attributes\\AppMeta' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/AppMeta.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Cacheable' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Cacheable.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Description' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Description.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Icon' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Icon.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Instructions' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Instructions.php',
+        'Laravel\\Mcp\\Server\\Attributes\\MimeType' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/MimeType.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Name' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Name.php',
+        'Laravel\\Mcp\\Server\\Attributes\\RendersApp' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/RendersApp.php',
+        'Laravel\\Mcp\\Server\\Attributes\\ServerAttribute' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/ServerAttribute.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Title' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Title.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Uri' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Uri.php',
+        'Laravel\\Mcp\\Server\\Attributes\\Version' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Attributes/Version.php',
+        'Laravel\\Mcp\\Server\\Completions\\ArrayCompletionResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Completions/ArrayCompletionResponse.php',
+        'Laravel\\Mcp\\Server\\Completions\\CompletionHelper' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Completions/CompletionHelper.php',
+        'Laravel\\Mcp\\Server\\Completions\\CompletionResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Completions/CompletionResponse.php',
+        'Laravel\\Mcp\\Server\\Completions\\DirectCompletionResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Completions/DirectCompletionResponse.php',
+        'Laravel\\Mcp\\Server\\Completions\\EnumCompletionResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Completions/EnumCompletionResponse.php',
+        'Laravel\\Mcp\\Server\\Concerns\\HasAnnotations' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Concerns/HasAnnotations.php',
+        'Laravel\\Mcp\\Server\\Concerns\\HasIcons' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Concerns/HasIcons.php',
+        'Laravel\\Mcp\\Server\\Concerns\\HasMeta' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Concerns/HasMeta.php',
+        'Laravel\\Mcp\\Server\\Concerns\\HasStructuredContent' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Concerns/HasStructuredContent.php',
+        'Laravel\\Mcp\\Server\\Concerns\\ReadsAttributes' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Concerns/ReadsAttributes.php',
+        'Laravel\\Mcp\\Server\\Content\\Audio' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/Audio.php',
+        'Laravel\\Mcp\\Server\\Content\\Blob' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/Blob.php',
+        'Laravel\\Mcp\\Server\\Content\\Image' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/Image.php',
+        'Laravel\\Mcp\\Server\\Content\\Notification' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/Notification.php',
+        'Laravel\\Mcp\\Server\\Content\\ResourceLink' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/ResourceLink.php',
+        'Laravel\\Mcp\\Server\\Content\\StructuredContentText' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/StructuredContentText.php',
+        'Laravel\\Mcp\\Server\\Content\\Text' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Content/Text.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Annotation' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Annotation.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Completable' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Completable.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Content' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Content.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Errable' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Errable.php',
+        'Laravel\\Mcp\\Server\\Contracts\\HasUriTemplate' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/HasUriTemplate.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Method' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Method.php',
+        'Laravel\\Mcp\\Server\\Contracts\\Transport' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Contracts/Transport.php',
+        'Laravel\\Mcp\\Server\\Http\\Controllers\\OAuthRegisterController' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Http/Controllers/OAuthRegisterController.php',
+        'Laravel\\Mcp\\Server\\McpServiceProvider' => __DIR__ . '/..' . '/laravel/mcp/src/Server/McpServiceProvider.php',
+        'Laravel\\Mcp\\Server\\Methods\\CallTool' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/CallTool.php',
+        'Laravel\\Mcp\\Server\\Methods\\CompletionComplete' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/CompletionComplete.php',
+        'Laravel\\Mcp\\Server\\Methods\\Concerns\\InteractsWithResponses' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Concerns/InteractsWithResponses.php',
+        'Laravel\\Mcp\\Server\\Methods\\Concerns\\ResolvesPrompts' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Concerns/ResolvesPrompts.php',
+        'Laravel\\Mcp\\Server\\Methods\\Concerns\\ResolvesResources' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Concerns/ResolvesResources.php',
+        'Laravel\\Mcp\\Server\\Methods\\Discover' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Discover.php',
+        'Laravel\\Mcp\\Server\\Methods\\GetPrompt' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/GetPrompt.php',
+        'Laravel\\Mcp\\Server\\Methods\\GetSkill' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/GetSkill.php',
+        'Laravel\\Mcp\\Server\\Methods\\Initialize' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Initialize.php',
+        'Laravel\\Mcp\\Server\\Methods\\ListPrompts' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ListPrompts.php',
+        'Laravel\\Mcp\\Server\\Methods\\ListResourceTemplates' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ListResourceTemplates.php',
+        'Laravel\\Mcp\\Server\\Methods\\ListResources' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ListResources.php',
+        'Laravel\\Mcp\\Server\\Methods\\ListSkills' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ListSkills.php',
+        'Laravel\\Mcp\\Server\\Methods\\ListTools' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ListTools.php',
+        'Laravel\\Mcp\\Server\\Methods\\Listen' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Listen.php',
+        'Laravel\\Mcp\\Server\\Methods\\Ping' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/Ping.php',
+        'Laravel\\Mcp\\Server\\Methods\\ReadResource' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Methods/ReadResource.php',
+        'Laravel\\Mcp\\Server\\Middleware\\AddAuthorizationFramingHeaders' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Middleware/AddAuthorizationFramingHeaders.php',
+        'Laravel\\Mcp\\Server\\Middleware\\AddWwwAuthenticateHeader' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Middleware/AddWwwAuthenticateHeader.php',
+        'Laravel\\Mcp\\Server\\Middleware\\ReorderJsonAccept' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Middleware/ReorderJsonAccept.php',
+        'Laravel\\Mcp\\Server\\Middleware\\ValidateMcpHeaders' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Middleware/ValidateMcpHeaders.php',
+        'Laravel\\Mcp\\Server\\Middleware\\ValidateOrigin' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Middleware/ValidateOrigin.php',
+        'Laravel\\Mcp\\Server\\Pagination\\CursorPaginator' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Pagination/CursorPaginator.php',
+        'Laravel\\Mcp\\Server\\Primitive' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Primitive.php',
+        'Laravel\\Mcp\\Server\\Prompt' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Prompt.php',
+        'Laravel\\Mcp\\Server\\Prompts\\Argument' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Prompts/Argument.php',
+        'Laravel\\Mcp\\Server\\Registrar' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Registrar.php',
+        'Laravel\\Mcp\\Server\\Resource' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Resource.php',
+        'Laravel\\Mcp\\Server\\ServerContext' => __DIR__ . '/..' . '/laravel/mcp/src/Server/ServerContext.php',
+        'Laravel\\Mcp\\Server\\Skill' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Skill.php',
+        'Laravel\\Mcp\\Server\\Skills\\DirectorySkill' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Skills/DirectorySkill.php',
+        'Laravel\\Mcp\\Server\\Skills\\SkillResource' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Skills/SkillResource.php',
+        'Laravel\\Mcp\\Server\\Testing\\PendingTestResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Testing/PendingTestResponse.php',
+        'Laravel\\Mcp\\Server\\Testing\\TestListResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Testing/TestListResponse.php',
+        'Laravel\\Mcp\\Server\\Testing\\TestResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Testing/TestResponse.php',
+        'Laravel\\Mcp\\Server\\Tool' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tool.php',
+        'Laravel\\Mcp\\Server\\ToolInvoker' => __DIR__ . '/..' . '/laravel/mcp/src/Server/ToolInvoker.php',
+        'Laravel\\Mcp\\Server\\Tools\\Annotations\\IsDestructive' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/Annotations/IsDestructive.php',
+        'Laravel\\Mcp\\Server\\Tools\\Annotations\\IsIdempotent' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/Annotations/IsIdempotent.php',
+        'Laravel\\Mcp\\Server\\Tools\\Annotations\\IsOpenWorld' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/Annotations/IsOpenWorld.php',
+        'Laravel\\Mcp\\Server\\Tools\\Annotations\\IsReadOnly' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/Annotations/IsReadOnly.php',
+        'Laravel\\Mcp\\Server\\Tools\\Annotations\\ToolAnnotation' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/Annotations/ToolAnnotation.php',
+        'Laravel\\Mcp\\Server\\Tools\\ExecuteTools' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/ExecuteTools.php',
+        'Laravel\\Mcp\\Server\\Tools\\SearchTools' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/SearchTools.php',
+        'Laravel\\Mcp\\Server\\Tools\\ToolSearch' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Tools/ToolSearch.php',
+        'Laravel\\Mcp\\Server\\Transport\\FakeTransporter' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Transport/FakeTransporter.php',
+        'Laravel\\Mcp\\Server\\Transport\\HttpTransport' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Transport/HttpTransport.php',
+        'Laravel\\Mcp\\Server\\Transport\\StdioTransport' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Transport/StdioTransport.php',
+        'Laravel\\Mcp\\Server\\Ui\\AppMeta' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/AppMeta.php',
+        'Laravel\\Mcp\\Server\\Ui\\Csp' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/Csp.php',
+        'Laravel\\Mcp\\Server\\Ui\\Enums\\Library' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/Enums/Library.php',
+        'Laravel\\Mcp\\Server\\Ui\\Enums\\Permission' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/Enums/Permission.php',
+        'Laravel\\Mcp\\Server\\Ui\\Enums\\Visibility' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/Enums/Visibility.php',
+        'Laravel\\Mcp\\Server\\Ui\\Permissions' => __DIR__ . '/..' . '/laravel/mcp/src/Server/Ui/Permissions.php',
+        'Laravel\\Mcp\\Support\\MirroredParameter' => __DIR__ . '/..' . '/laravel/mcp/src/Support/MirroredParameter.php',
+        'Laravel\\Mcp\\Support\\MirroredParameterType' => __DIR__ . '/..' . '/laravel/mcp/src/Support/MirroredParameterType.php',
+        'Laravel\\Mcp\\Support\\MirroredParameters' => __DIR__ . '/..' . '/laravel/mcp/src/Support/MirroredParameters.php',
+        'Laravel\\Mcp\\Support\\SchemaPath' => __DIR__ . '/..' . '/laravel/mcp/src/Support/SchemaPath.php',
+        'Laravel\\Mcp\\Support\\UriTemplate' => __DIR__ . '/..' . '/laravel/mcp/src/Support/UriTemplate.php',
+        'Laravel\\Mcp\\Support\\ValidationMessages' => __DIR__ . '/..' . '/laravel/mcp/src/Support/ValidationMessages.php',
+        'Laravel\\Mcp\\Transport\\HeaderValue' => __DIR__ . '/..' . '/laravel/mcp/src/Transport/HeaderValue.php',
+        'Laravel\\Mcp\\Transport\\JsonRpcNotification' => __DIR__ . '/..' . '/laravel/mcp/src/Transport/JsonRpcNotification.php',
+        'Laravel\\Mcp\\Transport\\JsonRpcRequest' => __DIR__ . '/..' . '/laravel/mcp/src/Transport/JsonRpcRequest.php',
+        'Laravel\\Mcp\\Transport\\JsonRpcResponse' => __DIR__ . '/..' . '/laravel/mcp/src/Transport/JsonRpcResponse.php',
+        'Laravel\\Mcp\\WebClient' => __DIR__ . '/..' . '/laravel/mcp/src/WebClient.php',
         'Laravel\\Pail\\Console\\Commands\\PailCommand' => __DIR__ . '/..' . '/laravel/pail/src/Console/Commands/PailCommand.php',
         'Laravel\\Pail\\Contracts\\Printer' => __DIR__ . '/..' . '/laravel/pail/src/Contracts/Printer.php',
         'Laravel\\Pail\\File' => __DIR__ . '/..' . '/laravel/pail/src/File.php',
@@ -3427,6 +3785,55 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Laravel\\Prompts\\Themes\\Default\\TextareaPromptRenderer' => __DIR__ . '/..' . '/laravel/prompts/src/Themes/Default/TextareaPromptRenderer.php',
         'Laravel\\Prompts\\Themes\\Default\\TitleRenderer' => __DIR__ . '/..' . '/laravel/prompts/src/Themes/Default/TitleRenderer.php',
         'Laravel\\Prompts\\Title' => __DIR__ . '/..' . '/laravel/prompts/src/Title.php',
+        'Laravel\\Roster\\ApproachResult' => __DIR__ . '/..' . '/laravel/roster/src/ApproachResult.php',
+        'Laravel\\Roster\\Console\\ScanCommand' => __DIR__ . '/..' . '/laravel/roster/src/Console/ScanCommand.php',
+        'Laravel\\Roster\\Detectors\\AgentsDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/AgentsDetector.php',
+        'Laravel\\Roster\\Detectors\\ApproachDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/ApproachDetector.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\AuthRetrievalStyle' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/AuthRetrievalStyle.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\AuthorizationStyle' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/AuthorizationStyle.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\CommandSignatureSyntax' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/CommandSignatureSyntax.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\Convention' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/Convention.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\EnumCasing' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/EnumCasing.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\MassAssignment' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/MassAssignment.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\ModelKeyStyle' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/ModelKeyStyle.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\NotificationSendStyle' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/NotificationSendStyle.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\ValidationStyle' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/ValidationStyle.php',
+        'Laravel\\Roster\\Detectors\\Approaches\\ValidationSyntax' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/Approaches/ValidationSyntax.php',
+        'Laravel\\Roster\\Detectors\\BrowserTestFrameworkDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/BrowserTestFrameworkDetector.php',
+        'Laravel\\Roster\\Detectors\\EditorsDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/EditorsDetector.php',
+        'Laravel\\Roster\\Detectors\\FrontendDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/FrontendDetector.php',
+        'Laravel\\Roster\\Detectors\\MarkerDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/MarkerDetector.php',
+        'Laravel\\Roster\\Detectors\\StackDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/StackDetector.php',
+        'Laravel\\Roster\\Detectors\\StarterKitDetector' => __DIR__ . '/..' . '/laravel/roster/src/Detectors/StarterKitDetector.php',
+        'Laravel\\Roster\\Ecosystems\\Ecosystem' => __DIR__ . '/..' . '/laravel/roster/src/Ecosystems/Ecosystem.php',
+        'Laravel\\Roster\\Ecosystems\\JsEcosystem' => __DIR__ . '/..' . '/laravel/roster/src/Ecosystems/JsEcosystem.php',
+        'Laravel\\Roster\\Enums\\Agent' => __DIR__ . '/..' . '/laravel/roster/src/Enums/Agent.php',
+        'Laravel\\Roster\\Enums\\Approach' => __DIR__ . '/..' . '/laravel/roster/src/Enums/Approach.php',
+        'Laravel\\Roster\\Enums\\BrowserTestFramework' => __DIR__ . '/..' . '/laravel/roster/src/Enums/BrowserTestFramework.php',
+        'Laravel\\Roster\\Enums\\Editor' => __DIR__ . '/..' . '/laravel/roster/src/Enums/Editor.php',
+        'Laravel\\Roster\\Enums\\Frontend' => __DIR__ . '/..' . '/laravel/roster/src/Enums/Frontend.php',
+        'Laravel\\Roster\\Enums\\JsPackageManager' => __DIR__ . '/..' . '/laravel/roster/src/Enums/JsPackageManager.php',
+        'Laravel\\Roster\\Enums\\PackageSource' => __DIR__ . '/..' . '/laravel/roster/src/Enums/PackageSource.php',
+        'Laravel\\Roster\\Enums\\Stack' => __DIR__ . '/..' . '/laravel/roster/src/Enums/Stack.php',
+        'Laravel\\Roster\\Facades\\Project' => __DIR__ . '/..' . '/laravel/roster/src/Facades/Project.php',
+        'Laravel\\Roster\\Package' => __DIR__ . '/..' . '/laravel/roster/src/Package.php',
+        'Laravel\\Roster\\PackageCollection' => __DIR__ . '/..' . '/laravel/roster/src/PackageCollection.php',
+        'Laravel\\Roster\\ProjectManager' => __DIR__ . '/..' . '/laravel/roster/src/ProjectManager.php',
+        'Laravel\\Roster\\ProjectScan' => __DIR__ . '/..' . '/laravel/roster/src/ProjectScan.php',
+        'Laravel\\Roster\\RosterServiceProvider' => __DIR__ . '/..' . '/laravel/roster/src/RosterServiceProvider.php',
+        'Laravel\\Roster\\Scanners\\BunPackageLock' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/BunPackageLock.php',
+        'Laravel\\Roster\\Scanners\\ComposerLock' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/ComposerLock.php',
+        'Laravel\\Roster\\Scanners\\Concerns\\ParsesManifests' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/Concerns/ParsesManifests.php',
+        'Laravel\\Roster\\Scanners\\JsLockfile' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/JsLockfile.php',
+        'Laravel\\Roster\\Scanners\\JsPackageScanner' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/JsPackageScanner.php',
+        'Laravel\\Roster\\Scanners\\NpmPackageLock' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/NpmPackageLock.php',
+        'Laravel\\Roster\\Scanners\\PackageJson' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/PackageJson.php',
+        'Laravel\\Roster\\Scanners\\PackageScanner' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/PackageScanner.php',
+        'Laravel\\Roster\\Scanners\\PnpmPackageLock' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/PnpmPackageLock.php',
+        'Laravel\\Roster\\Scanners\\YarnPackageLock' => __DIR__ . '/..' . '/laravel/roster/src/Scanners/YarnPackageLock.php',
+        'Laravel\\Roster\\Support\\ApproachSet' => __DIR__ . '/..' . '/laravel/roster/src/Support/ApproachSet.php',
+        'Laravel\\Roster\\Support\\EnumSet' => __DIR__ . '/..' . '/laravel/roster/src/Support/EnumSet.php',
+        'Laravel\\Roster\\Support\\SourceFiles' => __DIR__ . '/..' . '/laravel/roster/src/Support/SourceFiles.php',
         'Laravel\\Sail\\Console\\AddCommand' => __DIR__ . '/..' . '/laravel/sail/src/Console/AddCommand.php',
         'Laravel\\Sail\\Console\\Concerns\\InteractsWithDockerComposeServices' => __DIR__ . '/..' . '/laravel/sail/src/Console/Concerns/InteractsWithDockerComposeServices.php',
         'Laravel\\Sail\\Console\\InstallCommand' => __DIR__ . '/..' . '/laravel/sail/src/Console/InstallCommand.php',
@@ -4243,6 +4650,16 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'NunoMaduro\\Collision\\Provider' => __DIR__ . '/..' . '/nunomaduro/collision/src/Provider.php',
         'NunoMaduro\\Collision\\SolutionsRepositories\\NullSolutionsRepository' => __DIR__ . '/..' . '/nunomaduro/collision/src/SolutionsRepositories/NullSolutionsRepository.php',
         'NunoMaduro\\Collision\\Writer' => __DIR__ . '/..' . '/nunomaduro/collision/src/Writer.php',
+        'Orchestra\\Sidekick\\Console\\Concerns\\ConfiguresPrompts' => __DIR__ . '/..' . '/orchestra/sidekick/src/Console/Concerns/ConfiguresPrompts.php',
+        'Orchestra\\Sidekick\\Console\\Task' => __DIR__ . '/..' . '/orchestra/sidekick/src/Console/Task.php',
+        'Orchestra\\Sidekick\\Eloquent\\Concerns\\HasPreviousAttributes' => __DIR__ . '/..' . '/orchestra/sidekick/src/Eloquent/Concerns/HasPreviousAttributes.php',
+        'Orchestra\\Sidekick\\Eloquent\\Watcher' => __DIR__ . '/..' . '/orchestra/sidekick/src/Eloquent/Watcher.php',
+        'Orchestra\\Sidekick\\Env' => __DIR__ . '/..' . '/orchestra/sidekick/src/Env.php',
+        'Orchestra\\Sidekick\\FluentDecorator' => __DIR__ . '/..' . '/orchestra/sidekick/src/FluentDecorator.php',
+        'Orchestra\\Sidekick\\PhpExecutableFinder' => __DIR__ . '/..' . '/orchestra/sidekick/src/PhpExecutableFinder.php',
+        'Orchestra\\Sidekick\\SensitiveValue' => __DIR__ . '/..' . '/orchestra/sidekick/src/SensitiveValue.php',
+        'Orchestra\\Sidekick\\UndefinedValue' => __DIR__ . '/..' . '/orchestra/sidekick/src/UndefinedValue.php',
+        'Override' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/Override.php',
         'PHPUnit\\Event\\Application\\Finished' => __DIR__ . '/..' . '/phpunit/phpunit/src/Event/Events/Application/Finished.php',
         'PHPUnit\\Event\\Application\\FinishedSubscriber' => __DIR__ . '/..' . '/phpunit/phpunit/src/Event/Events/Application/FinishedSubscriber.php',
         'PHPUnit\\Event\\Application\\Started' => __DIR__ . '/..' . '/phpunit/phpunit/src/Event/Events/Application/Started.php',
@@ -6166,6 +6583,7 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Random\\RandomException' => __DIR__ . '/..' . '/symfony/polyfill-php82/Resources/stubs/Random/RandomException.php',
         'ReflectionConstant' => __DIR__ . '/..' . '/symfony/polyfill-php84/Resources/stubs/ReflectionConstant.php',
         'RoundingMode' => __DIR__ . '/..' . '/symfony/polyfill-php84/Resources/stubs/RoundingMode.php',
+        'SQLite3Exception' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/SQLite3Exception.php',
         'SebastianBergmann\\CliParser\\AmbiguousOptionException' => __DIR__ . '/..' . '/sebastian/cli-parser/src/exceptions/AmbiguousOptionException.php',
         'SebastianBergmann\\CliParser\\Exception' => __DIR__ . '/..' . '/sebastian/cli-parser/src/exceptions/Exception.php',
         'SebastianBergmann\\CliParser\\OptionDoesNotAllowArgumentException' => __DIR__ . '/..' . '/sebastian/cli-parser/src/exceptions/OptionDoesNotAllowArgumentException.php',
@@ -7469,6 +7887,7 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Symfony\\Polyfill\\Php82\\Php82' => __DIR__ . '/..' . '/symfony/polyfill-php82/Php82.php',
         'Symfony\\Polyfill\\Php82\\Random\\Engine\\Secure' => __DIR__ . '/..' . '/symfony/polyfill-php82/Random/Engine/Secure.php',
         'Symfony\\Polyfill\\Php82\\SensitiveParameterValue' => __DIR__ . '/..' . '/symfony/polyfill-php82/SensitiveParameterValue.php',
+        'Symfony\\Polyfill\\Php83\\Php83' => __DIR__ . '/..' . '/symfony/polyfill-php83/Php83.php',
         'Symfony\\Polyfill\\Php84\\Php84' => __DIR__ . '/..' . '/symfony/polyfill-php84/Php84.php',
         'Symfony\\Polyfill\\Php85\\Php85' => __DIR__ . '/..' . '/symfony/polyfill-php85/Php85.php',
         'Symfony\\Polyfill\\Php86\\Php86' => __DIR__ . '/..' . '/symfony/polyfill-php86/Php86.php',
@@ -7508,7 +7927,8 @@ class ComposerStaticInitcda2add6397422fb1a2eb5b9207f1575
         'Termwind\\ValueObjects\\Node' => __DIR__ . '/..' . '/nunomaduro/termwind/src/ValueObjects/Node.php',
         'Termwind\\ValueObjects\\Style' => __DIR__ . '/..' . '/nunomaduro/termwind/src/ValueObjects/Style.php',
         'Termwind\\ValueObjects\\Styles' => __DIR__ . '/..' . '/nunomaduro/termwind/src/ValueObjects/Styles.php',
-        'Tests\\Feature\\Auth\\AuthenticationTest' => __DIR__ . '/../..' . '/tests/Feature/Auth/AuthenticationTest.php',
+        'Tests\\Feature\\AdminAccessTest' => __DIR__ . '/../..' . '/tests/Feature/AdminAccessTest.php',
+        'Tests\\Feature\\AdminBikeCrudTest' => __DIR__ . '/../..' . '/tests/Feature/AdminBikeCrudTest.php',
         'Tests\\Feature\\Auth\\EmailVerificationTest' => __DIR__ . '/../..' . '/tests/Feature/Auth/EmailVerificationTest.php',
         'Tests\\Feature\\Auth\\PasswordConfirmationTest' => __DIR__ . '/../..' . '/tests/Feature/Auth/PasswordConfirmationTest.php',
         'Tests\\Feature\\Auth\\PasswordResetTest' => __DIR__ . '/../..' . '/tests/Feature/Auth/PasswordResetTest.php',

@@ -17,9 +17,22 @@
                     </x-nav-link>
 
                     @auth
+                        @if (Auth::user()->isAdmin())
+                            <x-nav-link :href="route('admin.panel')" :active="request()->routeIs('admin.*')">
+                                Administración
+                            </x-nav-link>
+                        @endif
                         <x-nav-link :href="route('bookings.index')" :active="request()->routeIs('bookings.*')">
                             Mis reservas
                         </x-nav-link>
+                        @if (Auth::user()->age >= 18)
+                            <x-nav-link :href="route('panel')" :active="request()->routeIs('panel')">
+                                Panel
+                            </x-nav-link>
+                            <x-nav-link :href="route('high-ages')" :active="request()->routeIs('high-ages')">
+                                High Ages
+                            </x-nav-link>
+                        @endif
                     @endauth
                 </div>
             </div>
@@ -90,9 +103,22 @@
             </x-responsive-nav-link>
 
             @auth
+                @if (Auth::user()->isAdmin())
+                    <x-responsive-nav-link :href="route('admin.panel')" :active="request()->routeIs('admin.*')">
+                        Administración
+                    </x-responsive-nav-link>
+                @endif
                 <x-responsive-nav-link :href="route('bookings.index')" :active="request()->routeIs('bookings.*')">
                     Mis reservas
                 </x-responsive-nav-link>
+                @if (Auth::user()->age >= 18)
+                    <x-responsive-nav-link :href="route('panel')" :active="request()->routeIs('panel')">
+                        Panel
+                    </x-responsive-nav-link>
+                    <x-responsive-nav-link :href="route('high-ages')" :active="request()->routeIs('high-ages')">
+                        High Ages
+                    </x-responsive-nav-link>
+                @endif
             @endauth
         </div>
 
